@@ -1,115 +1,29 @@
 [
   {
-    "dish": "tapasbord med jamón serrano, chorizo, manchego, oliven, mandler og gambas al ajillo",
+    "dish": "crispy duck med pannekaker, agurk og vårløk",
     "http": "200",
     "success": true,
     "status": null,
     "questions": null,
-    "introText": "Hvitvin og rødvin passer begge godt til tapasbordet: friskheten i hvitvin løfter de hvitløksduftende rekene og salte oliven, mens rødvinens fruktighet møter chorizo, jamón og manchego. Fillaboa Albariño byr på en livlig, sitruspreget stil som særlig kler sjømat og salt snacks, mens Delampa Mr. Jenares Verdejo har et rundere, urtefriskt preg som spiller fint med både oliven og mandler. Tempore Garnacha Altos de Cascán er det mykere, fruktige valget for deg som vil lene deg inn i de krydrede kjøttsmakene og osten. Velg hvitvin for et friskere og lettere uttrykk, eller Garnacha for mer varme og bærpreg.",
+    "introText": "Rødvin passer godt til crispy duck fordi fruktigheten møter det rike, sprø kjøttet, mens friskhet og krydder spiller fint mot agurk, vårløk og pannekaker. Dom. Dupasquier Bourgogne Pinot Noir 2025 er det lette og elegante valget, med en saftig stil som lar anden stå i sentrum. Cave de Tain Syrah Première Note 2021 byr på mer pepper og mørk frukt, mens Dorrance Syrah Cuvée Ameena 2022 har en fyldigere og mer konsentrert karakter. Velg Pinot Noir for finesse, eller en av Syrah-vinene for mer kraft og krydderpreg.",
     "meta": {
     },
     "sponsored": null,
     "recommendations": [
       {
-        "score": 0.9268,
+        "score": 0.9281999999999999,
         "wineType": null,
-        "name": "Fillaboa Albariño 2023",
-        "producer": "Granja Fillaboa",
+        "name": "Dom. Dupasquier Bourgogne Pinot Noir 2025",
+        "producer": "Dom. Dupasquier",
         "grape": null,
-        "region": "Galicia",
-        "country": "Spania",
-        "price": 250,
-        "code": "3037901",
+        "region": "Burgund",
+        "country": "Frankrike",
+        "price": 229.9,
+        "code": "1013801",
         "description": null
       },
       {
-        "score": 0.9268,
-        "wineType": null,
-        "name": "Delampa Mr. Jenares Verdejo",
-        "producer": "Bod. Delampa",
-        "grape": null,
-        "region": null,
-        "country": "Spania",
-        "price": 189.5,
-        "code": "17866501",
-        "description": null
-      },
-      {
-        "score": 0.9268,
-        "wineType": null,
-        "name": "Tempore Garnacha Altos de Cascán 2024",
-        "producer": "Bodegas Tempore",
-        "grape": null,
-        "region": "Aragon",
-        "country": "Spania",
-        "price": 128,
-        "code": "16275001",
-        "description": null
-      }
-    ]
-  },
-  {
-    "dish": "spanske tapas med serranoskinke, chorizo, manchego og grillede reker",
-    "http": "200",
-    "success": true,
-    "status": null,
-    "questions": null,
-    "introText": "Hvitvin passer godt til tapasbordet fordi friskhet og livlig frukt løfter de grillede rekene og skjærer gjennom saltet i skinke, chorizo og manchego. Forjas del Salnés Rodrigo Méndez Cíes og Newton Johnson byr begge på Albariños friske, sitruspregede stil, men den galisiske utgaven har et tydelig kystpreg, mens den sørafrikanske gir en annen, gjerne rundere fruktighet. 912 de Altitud Verdejo sobre Lías er et mykere og mer urtepreget alternativ som kler både osten og den krydrede chorizoen. Velg Albariño for en stram og forfriskende kontrast, eller Verdejo om du ønsker en fyldigere vin med mer avrundet preg.",
-    "meta": {
-    },
-    "sponsored": null,
-    "recommendations": [
-      {
-        "score": 0.8855999999999999,
-        "wineType": null,
-        "name": "Forjas del Salnés Rodrigo Méndez Cíes Albariño 2025",
-        "producer": "Bod. Forjas del Salnes",
-        "grape": null,
-        "region": "Galicia",
-        "country": "Spania",
-        "price": 329.9,
-        "code": "10030201",
-        "description": null
-      },
-      {
-        "score": 0.8855999999999999,
-        "wineType": null,
-        "name": "Newton Johnson Albariño 2024",
-        "producer": "Newton Johnson Wines",
-        "grape": null,
-        "region": "Cape South Coast",
-        "country": "Sør-Afrika",
-        "price": 299,
-        "code": "15774901",
-        "description": null
-      },
-      {
-        "score": 0.8855999999999999,
-        "wineType": null,
-        "name": "912 de Altitud Verdejo sobre Lías",
-        "producer": "Bodegas Veganzones",
-        "grape": null,
-        "region": "Castilla y León",
-        "country": "Spania",
-        "price": 222.9,
-        "code": "15368401",
-        "description": null
-      }
-    ]
-  },
-  {
-    "dish": "sprø and med kinesiske pannekaker, agurk, vårløk og hoisinsaus",
-    "http": "200",
-    "success": true,
-    "status": null,
-    "questions": null,
-    "introText": "Rødvinens frukt og krydder møter den sprø anden og står godt til hoisinsausens sødme og fylde. Cave de Tain Syrah Première Note og François Villard l’Appel des Sereines Syrah byr begge på mørk frukt og krydder, men den første er et mer direkte og saftig valg, mens Villard har en rikere og mer uttrykksfull stil. Dom. Dupasquier Bourgogne Pinot Noir er lettere og friskere, med rød frukt som gir et mer elegant motspill til sausen. Velg Syrah for mer kraft og krydder, eller Pinot Noir om du foretrekker en lettere vin som lar anden tre tydelig fram.",
-    "meta": {
-    },
-    "sponsored": null,
-    "recommendations": [
-      {
-        "score": 0.8607710688244173,
+        "score": 0.9281999999999999,
         "wineType": null,
         "name": "Cave de Tain Syrah Première Note 2021",
         "producer": "Cave de Tain l'Hermitage",
@@ -121,7 +35,44 @@
         "description": null
       },
       {
-        "score": 0.8540000200034822,
+        "score": 0.9281999999999999,
+        "wineType": null,
+        "name": "Dorrance Syrah Cuvée Ameena 2022",
+        "producer": "Dorrance Wines",
+        "grape": null,
+        "region": "Cape South Coast",
+        "country": "Sør-Afrika",
+        "price": 319.9,
+        "code": "14420401",
+        "description": null
+      }
+    ]
+  },
+  {
+    "dish": "sprøstekt and med hoisinsaus, agurk og ris",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "Rødvin passer godt til sprøstekt and fordi friskhet og saftig frukt balanserer det rike kjøttet, mens kryddertoner spiller fint sammen med sødmen i hoisinsausen. Cave de Tain Syrah Première Note og François Villard l'Appel des Sereines Syrah byr begge på mørkere frukt og krydder, men Villard fremstår gjerne som den mer fyldige og uttrykksfulle av de to. Dom. Dupasquier Bourgogne Pinot Noir er et lettere og mer elegant valg, med frisk rød frukt som lar agurken og de fine smakene i retten komme tydeligere frem. Velg en av Syrah-vinene for mer kraft og krydder, eller Pinot Noir for en friskere og mer delikat stil.",
+    "meta": {
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.8750829782127317,
+        "wineType": null,
+        "name": "Cave de Tain Syrah Première Note 2021",
+        "producer": "Cave de Tain l'Hermitage",
+        "grape": null,
+        "region": "Rhône",
+        "country": "Frankrike",
+        "price": 209.9,
+        "code": "10379101",
+        "description": null
+      },
+      {
+        "score": 0.8683119293917966,
         "wineType": null,
         "name": "François Villard l'Appel des Sereines Syrah 2022",
         "producer": "François Villard",
@@ -133,7 +84,7 @@
         "description": null
       },
       {
-        "score": 0.846086725169552,
+        "score": 0.8641140411152005,
         "wineType": null,
         "name": "Dom. Dupasquier Bourgogne Pinot Noir 2025",
         "producer": "Dom. Dupasquier",
@@ -147,344 +98,50 @@
     ]
   },
   {
-    "dish": "pekingand med pannekaker, agurk, vårløk og hoisinsaus",
+    "dish": "kinesisk sprø and med plommesaus og pannekaker",
     "http": "200",
     "success": true,
     "status": null,
     "questions": null,
-    "introText": "Rødvin passer godt til pekingandens saftige kjøtt og den sødmefulle, krydrede hoisinsausen, særlig når vinen har fruktighet og myke tanniner. Cave de Tain Syrah Première Note og François Villard l’Appel des Sereines Syrah byr begge på Syrah-druens mørke bærpreg og krydder, mens Villard gjerne fremstår som det mer uttrykksfulle valget. Giordano Primitivo di Manduria har en rundere, rikere fruktighet som møter sausens sødme på en innbydende måte. Velg Syrah for et mer krydret og nyansert følge, eller Primitivo om du foretrekker en fyldig og fruktig stil.",
+    "introText": "Rødvin passer godt til sprø and fordi frukten møter den sødmefulle plommesausen, mens vinens friskhet balanserer det rike kjøttet. Melville Syrah byr på mørkere frukt og mer krydderpreg, mens de to pinot noir-vinene er lettere og friskere i uttrykket. Johan Vineyard Estate Pinot Noir har en mer elegant og nyansert stil, mens Dancing Water Artist Series Pinot Noir er et livligere valg med saftig frukt. Velg Syrah hvis du ønsker mer kraft og krydder, eller en av pinot noir-vinene for en lettere og mer delikat kombinasjon.",
     "meta": {
     },
     "sponsored": null,
     "recommendations": [
       {
-        "score": 0.8555168633033474,
+        "score": 0.8802188277038372,
         "wineType": null,
-        "name": "Cave de Tain Syrah Première Note 2021",
-        "producer": "Cave de Tain l'Hermitage",
-        "grape": null,
-        "region": "Rhône",
-        "country": "Frankrike",
-        "price": 209.9,
-        "code": "10379101",
-        "description": null
-      },
-      {
-        "score": 0.8487458144824123,
-        "wineType": null,
-        "name": "François Villard l'Appel des Sereines Syrah 2022",
-        "producer": "François Villard",
-        "grape": null,
-        "region": null,
-        "country": "Frankrike",
-        "price": 260.9,
-        "code": "1846101",
-        "description": null
-      },
-      {
-        "score": 0.8449122496697199,
-        "wineType": null,
-        "name": "Giordano Primitivo di Manduria 2022",
-        "producer": "Giordano",
-        "grape": null,
-        "region": "Puglia",
-        "country": "Italia",
-        "price": 169.9,
-        "code": "1471601",
-        "description": null
-      }
-    ]
-  },
-  {
-    "dish": "spekematfat med spekeskinke, fenalår, morr, flatbrød, rømme og eggerøre",
-    "http": "200",
-    "success": true,
-    "status": null,
-    "questions": null,
-    "introText": "Hvitvin og lett rødvin passer godt til spekematfatet: friskhet og frukt møter salt, fett og den milde fylden fra rømme og eggerøre. Bestheim Schlossberg Grand Cru Riesling byr på tydelig friskhet og aromatisk frukt, mens Leth Duett Riesling & Veltliner er et rundere, krydret alternativ med samme livlige preg. Foretrekker du rødvin, gir Sarnin-Berrux le Bojo Sutra saftig bærfrukt og en mykere stil som spiller fint med spekeskinken og fenalåret. Velg en av hvitvinene for et friskere uttrykk, eller gå for rødvinen om du ønsker mer frukt og varme i glasset.",
-    "meta": {
-    },
-    "sponsored": null,
-    "recommendations": [
-      {
-        "score": 0.9206,
-        "wineType": null,
-        "name": "Bestheim Schlossberg Grand Cru Riesling 2024",
-        "producer": "Bestheim",
-        "grape": null,
-        "region": "Alsace",
-        "country": "Frankrike",
-        "price": 250,
-        "code": "13625201",
-        "description": null
-      },
-      {
-        "score": 0.9206,
-        "wineType": null,
-        "name": "Leth Duett Riesling & Veltliner",
-        "producer": "Weing. Leth",
-        "grape": null,
-        "region": "Niederösterreich",
-        "country": "Østerrike",
-        "price": 229.9,
-        "code": "10328101",
-        "description": null
-      },
-      {
-        "score": 0.9031,
-        "wineType": null,
-        "name": "Sarnin-Berrux le Bojo Sutra 2023",
-        "producer": "Sarnin-Berrux",
-        "grape": null,
-        "region": "Burgund",
-        "country": "Frankrike",
-        "price": 189.9,
-        "code": "16896201",
-        "description": null
-      }
-    ]
-  },
-  {
-    "dish": "fenalår med flatbrød, rømme og potetsalat",
-    "http": "200",
-    "success": true,
-    "status": null,
-    "questions": null,
-    "introText": "Hvitvinens friskhet og rødvinens myke frukt passer begge godt til det salte, spekede fenalåret, mens syre og frukt frisker opp rømme og potetsalat. Bestheim Schlossberg Grand Cru Riesling byr på tydelig, livlig friskhet, mens Leth Duett Riesling & Veltliner har en rundere, krydret karakter som også kler flatbrødet. Chanin Sta. Rita Hills Pinot Noir gir et mykere og mer fruktpreget følge, med en annen type varme til det salte kjøttet. Velg en av hvitvinene om du ønsker et friskt løft, og Pinot Noir om du foretrekker en rundere, rødfruktig stil.",
-    "meta": {
-    },
-    "sponsored": null,
-    "recommendations": [
-      {
-        "score": 0.9181999999999999,
-        "wineType": null,
-        "name": "Bestheim Schlossberg Grand Cru Riesling 2024",
-        "producer": "Bestheim",
-        "grape": null,
-        "region": "Alsace",
-        "country": "Frankrike",
-        "price": 250,
-        "code": "13625201",
-        "description": null
-      },
-      {
-        "score": 0.9181999999999999,
-        "wineType": null,
-        "name": "Leth Duett Riesling & Veltliner",
-        "producer": "Weing. Leth",
-        "grape": null,
-        "region": "Niederösterreich",
-        "country": "Østerrike",
-        "price": 229.9,
-        "code": "10328101",
-        "description": null
-      },
-      {
-        "score": 0.9007,
-        "wineType": null,
-        "name": "Chanin Sta. Rita Hills Pinot Noir 2023",
-        "producer": "Chanin Wines",
+        "name": "Melville Syrah 2020",
+        "producer": "Melville Estate",
         "grape": null,
         "region": "California",
         "country": "USA",
-        "price": 419.9,
-        "code": "11039301",
-        "description": null
-      }
-    ]
-  },
-  {
-    "dish": "spekepølse med flatbrød, rømme og sylteagurk",
-    "http": "200",
-    "success": true,
-    "status": null,
-    "questions": null,
-    "introText": "Hvitvin passer godt til spekepølse med flatbrød, rømme og sylteagurk: friskheten løfter det salte og fete, mens frukten møter syrligheten i tilbehøret. Bestheim Schlossberg Grand Cru Riesling byr på en aromatisk, livlig stil, mens Dr. Loosen Erdener Treppchen Riesling Alte Reben Dry GG er tørrere og mer konsentrert. Loimer Kamptal Grüner Veltliner gir et friskere, krydret alternativ som spiller fint med både pølsen og sylteagurken. Velg Riesling for mer frukt og spenst, eller Grüner Veltliner for en mer urtepreget og tilbakeholden stil.",
-    "meta": {
-    },
-    "sponsored": null,
-    "recommendations": [
-      {
-        "score": 0.9232,
-        "wineType": null,
-        "name": "Bestheim Schlossberg Grand Cru Riesling 2024",
-        "producer": "Bestheim",
-        "grape": null,
-        "region": "Alsace",
-        "country": "Frankrike",
         "price": 250,
-        "code": "13625201",
+        "code": "15901301",
         "description": null
       },
       {
-        "score": 0.9232,
+        "score": 0.8726335830420273,
         "wineType": null,
-        "name": "Dr. Loosen Erdener Treppchen Riesling Alte Reben Dry GG 2022",
-        "producer": "Weing. Dr. Loosen",
+        "name": "Johan Vineyard Estate Pinot Noir 2021",
+        "producer": "Johan Vineyards",
         "grape": null,
-        "region": "Mosel",
-        "country": "Tyskland",
-        "price": 479.9,
-        "code": "17070701",
+        "region": "Oregon",
+        "country": "USA",
+        "price": 499,
+        "code": "13319101",
         "description": null
       },
       {
-        "score": 0.9232,
+        "score": 0.8726335830420273,
         "wineType": null,
-        "name": "Loimer Kamptal Grüner Veltliner 2025",
-        "producer": "Weing. Loimer",
+        "name": "Dancing Water Artist Series Pinot Noir 2024",
+        "producer": "Dancing Water Vineyard and Winery",
         "grape": null,
-        "region": "Niederösterreich",
-        "country": "Østerrike",
-        "price": 229.9,
-        "code": "12035401",
-        "description": null
-      }
-    ]
-  },
-  {
-    "dish": "thai grønn karri med kylling, kokosmelk og jasminris",
-    "http": "200",
-    "success": true,
-    "status": null,
-    "questions": null,
-    "introText": "Hvitvinens friske syre og fruktighet møter den kremete kokosmelken og frisker opp mot den aromatiske chilivarmen i grønn karrien. Markus Molitor Bernkasteler Badstube Riesling Spätlese feinherb byr på saftig frukt og en lett sødme som demper styrken, mens Schloss Johannisberg Rotlack Riesling Kabinett Feinherb har en lignende balanserende stil med et mer elegant og konsentrert uttrykk. Réserve de Lys Vouvray gir et rundere, mykere preg fra Chenin Blanc, som spiller fint med kokosmelken. Velg en av Rieslingene for ekstra friskhet og aromatisk løft, eller Vouvray for en mildere og mer avrundet match.",
-    "meta": {
-    },
-    "sponsored": null,
-    "recommendations": [
-      {
-        "score": 0.9231,
-        "wineType": null,
-        "name": "Markus Molitor Bernkasteler Badstube Riesling Spätlese feinherb 2024",
-        "producer": "Weing. Markus Molitor",
-        "grape": null,
-        "region": "Mosel",
-        "country": "Tyskland",
-        "price": 279.9,
-        "code": "20607501",
-        "description": null
-      },
-      {
-        "score": 0.9162546685180504,
-        "wineType": null,
-        "name": "Réserve de Lys Vouvray 2025",
-        "producer": "Castel Freres",
-        "grape": null,
-        "region": "Loire",
-        "country": "Frankrike",
-        "price": 154.9,
-        "code": "12268001",
-        "description": null
-      },
-      {
-        "score": 0.905726925909081,
-        "wineType": null,
-        "name": "Schloss Johannisberg Rotlack Riesling Kabinett Feinherb 2024",
-        "producer": "Schloss Johannisberg",
-        "grape": null,
-        "region": "Rheingau",
-        "country": "Tyskland",
-        "price": 399.9,
-        "code": "5940001",
-        "description": null
-      }
-    ]
-  },
-  {
-    "dish": "pad thai med reker, peanøtter og lime",
-    "http": "200",
-    "success": true,
-    "status": null,
-    "questions": null,
-    "introText": "Hvitvin passer godt til pad thai med reker, peanøtter og lime fordi friskhet og aromatisk frukt løfter rekene og møter rettens syrlige, sødmefulle og krydrede smaker. Peller Family Reserve Riesling byr på livlig sitrus og frukt, mens Markus Molitor Bernkasteler Badstube Riesling Kabinett feinherb har en mykere, lett sødmefull stil som kan dempe chilivarmen. Dopff & Irion Cuvée René Dopff Gewurztraminer er mer blomsterpreget og krydret, og gir et fyldigere, aromatisk uttrykk. Velg Peller for en frisk og rettlinjet stil, Markus Molitor for en rundere balanse eller Dopff & Irion hvis du ønsker mer duft og krydder i glasset.",
-    "meta": {
-    },
-    "sponsored": null,
-    "recommendations": [
-      {
-        "score": 0.9297027905567595,
-        "wineType": null,
-        "name": "Peller Family Reserve Riesling 2024",
-        "producer": "Peller Est.",
-        "grape": null,
-        "region": "Ontario",
-        "country": "Canada",
-        "price": 179.9,
-        "code": "19571301",
-        "description": null
-      },
-      {
-        "score": 0.9254628209025495,
-        "wineType": null,
-        "name": "Markus Molitor Bernkasteler Badstube Riesling Kabinett feinherb 2024",
-        "producer": "Weing. Markus Molitor",
-        "grape": null,
-        "region": "Mosel",
-        "country": "Tyskland",
-        "price": 250,
-        "code": "14318401",
-        "description": null
-      },
-      {
-        "score": 0.9251656865154687,
-        "wineType": null,
-        "name": "Dopff & Irion Cuvée René Dopff Gewurztraminer 2024",
-        "producer": "Dopff & Irion",
-        "grape": null,
-        "region": "Alsace",
-        "country": "Frankrike",
-        "price": 197.9,
-        "code": "74101",
-        "description": null
-      }
-    ]
-  },
-  {
-    "dish": "butter chicken med naan og ris",
-    "http": "200",
-    "success": true,
-    "status": null,
-    "questions": null,
-    "introText": "Hvitvin passer godt til butter chicken fordi friskheten løfter den kremete sausen, mens et hint av fruktighet møter rettens varme krydder på en behagelig måte. Schloss Johannisberg Rotlack Riesling Kabinett Feinherb byr på en elegant, lett sødmefull stil, mens Peller Family Reserve Riesling er et friskt og fruktig valg med en mer ukomplisert karakter. Leth Duett kombinerer Rieslingens livlighet med Grüner Veltliners krydrede friskhet og gir et litt annerledes uttrykk. Velg Schloss Johannisberg for en rundere og mer nyansert opplevelse, Peller for ren fruktighet eller Leth Duett hvis du vil ha ekstra krydderpreg.",
-    "meta": {
-    },
-    "sponsored": null,
-    "recommendations": [
-      {
-        "score": 0.9218999999999999,
-        "wineType": null,
-        "name": "Schloss Johannisberg Rotlack Riesling Kabinett Feinherb 2024",
-        "producer": "Schloss Johannisberg",
-        "grape": null,
-        "region": "Rheingau",
-        "country": "Tyskland",
-        "price": 399.9,
-        "code": "5940001",
-        "description": null
-      },
-      {
-        "score": 0.9046805102818666,
-        "wineType": null,
-        "name": "Peller Family Reserve Riesling 2024",
-        "producer": "Peller Est.",
-        "grape": null,
-        "region": "Ontario",
-        "country": "Canada",
-        "price": 179.9,
-        "code": "19571301",
-        "description": null
-      },
-      {
-        "score": 0.885276,
-        "wineType": null,
-        "name": "Leth Duett Riesling & Veltliner",
-        "producer": "Weing. Leth",
-        "grape": null,
-        "region": "Niederösterreich",
-        "country": "Østerrike",
-        "price": 229.9,
-        "code": "10328101",
+        "region": "Canterbury",
+        "country": "New Zealand",
+        "price": 245,
+        "code": "19396201",
         "description": null
       }
     ]
