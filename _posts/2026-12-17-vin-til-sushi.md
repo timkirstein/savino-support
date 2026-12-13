@@ -3,7 +3,7 @@ layout: post
 title: "Vin til sushi"
 description: "Sushi samler syrlig ris, rå fisk, salt soyasaus og sterk wasabi. Velg en frisk, tørr hvitvin eller musserende vin med god syre og uten eik."
 lead: "Sushi samler syrlig ris, rå fisk, salt soyasaus og sterk wasabi. Velg en frisk, tørr hvitvin eller musserende vin med god syre og uten eik."
-date: 2026-12-19
+date: 2026-12-17
 category: Sjømat
 permalink: /blogg/vin-til-sushi/
 dish: "sushi med laks, tunfisk og reker, soyasaus, wasabi og syltet ingefær"

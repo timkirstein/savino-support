@@ -3,7 +3,7 @@ layout: post
 title: "Vin til skrei"
 description: "Skrei er mild, saftig og litt søtlig, og serveres gjerne med poteter, gulrot og smørsaus. Velg en frisk, ren hvitvin med god syre og lite eik."
 lead: "Skrei er mild, saftig og litt søtlig, og serveres gjerne med poteter, gulrot og smørsaus. Velg en frisk, ren hvitvin med god syre og lite eik."
-date: 2026-12-17
+date: 2026-12-16
 category: Sjømat
 permalink: /blogg/vin-til-skrei/
 dish: "skrei med kokte poteter, gulrot og smørsaus"
