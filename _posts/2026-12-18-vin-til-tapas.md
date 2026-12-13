@@ -6,11 +6,11 @@ lead: "Et tapasbord med serranoskinke, chorizo, manchego, oliven og gambas al aj
 date: 2026-12-18
 category: Forrett
 permalink: /blogg/vin-til-tapas/
-dish: "tapasbord med jamón serrano, chorizo, manchego, oliven, mandler og gambas al ajillo"
+dish: "tapas med chorizo, serranoskinke, manchego, oliven, patatas bravas med aioli og gambas al ajillo"
 ---
 **Kort svar:** frisk syre, saftig frukt og allsidighet er det du bør se etter i vin til tapas. Albariño, Verdejo, Garnacha og tørr sherry fra Spania dekker det meste.
 
-Tapas er ikke én rett, men mange små: spekeskinke, chorizo, manchego, oliven, saltede mandler og hvitløksreker i olje. Det er sosial mat som spises over lang tid, og det gjør vinvalget litt annerledes enn til en vanlig middag. Vinen må fungere til salt, fett, krydder og sjømat samtidig.
+Tapas er ikke én rett, men mange små: spekeskinke, chorizo, manchego, oliven, patatas bravas med aioli og hvitløksreker i olje. Det er sosial mat som spises over lang tid, og det gjør vinvalget litt annerledes enn til en vanlig middag. Vinen må fungere til salt, fett, krydder og sjømat samtidig.
 
 ## Hva å se etter i vinen
 

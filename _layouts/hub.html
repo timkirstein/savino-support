@@ -35,7 +35,7 @@ layout: default
       {% include hub-sections.html %}
 
       <aside class="hub-cta" aria-label="Spør Savino">
-        <h2>{{ page.cta_title | default: "Har du en annen rett?" }}</h2>
+        <h3>{{ page.cta_title | default: "Har du en annen rett?" }}</h3>
         <p>{{ page.cta_text | default: "Beskriv retten i Savino, med tilberedning, saus og tilbehør, så finner appen viner fra Vinmonopolet-butikken din som passer akkurat til den." }}</p>
         <div class="ctas">
           <a class="cta-store" href="{% include store-url.html store="ios" placement="hub_cta" %}" target="_blank" rel="noopener" data-track="download_click" data-store="ios">App Store</a>
