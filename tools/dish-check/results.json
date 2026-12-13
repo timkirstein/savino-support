@@ -1,0 +1,198 @@
+[
+  {
+    "dish": "ovnsbakt Mont d'Or med kokte poteter og spekeskinke",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "Hvitvinens friske syre og aromatiske frukt skjærer elegant gjennom den varme, kremete Mont d’Or-en, mens den også løfter fram potetene og balanserer spekeskinkens saltpreg. Schlumberger Kitterlé Grand Cru Riesling byr på et konsentrert, mineralsk uttrykk, mens Leth Duett kombinerer Rieslingens friskhet med Grüner Veltliners krydrede, runde karakter. A.J. Adam Riesling Trocken er et tørrere og mer stramt valg, med livlig friskhet som gir fin kontrast til ostens fylde. Velg Schlumberger for mer dybde, Leth Duett for en mykere og krydret stil, eller A.J. Adam om du foretrekker en tydelig tørr og frisk vin.",
+    "meta": {
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9218,
+        "wineType": null,
+        "name": "Schlumberger Kitterlé Grand Cru Riesling 2024",
+        "producer": "Dom. Schlumberger",
+        "grape": null,
+        "region": "Alsace",
+        "country": "Frankrike",
+        "price": 269.9,
+        "code": "7513501",
+        "description": null
+      },
+      {
+        "score": 0.9218,
+        "wineType": null,
+        "name": "Leth Duett Riesling & Veltliner",
+        "producer": "Weing. Leth",
+        "grape": null,
+        "region": "Niederösterreich",
+        "country": "Østerrike",
+        "price": 229.9,
+        "code": "10328101",
+        "description": null
+      },
+      {
+        "score": 0.9218,
+        "wineType": null,
+        "name": "A.J. Adam Riesling Trocken",
+        "producer": "Weingut A.J. Adam",
+        "grape": null,
+        "region": "Mosel",
+        "country": "Tyskland",
+        "price": 324,
+        "code": "10826901",
+        "description": null
+      }
+    ]
+  },
+  {
+    "dish": "skrei med kokte poteter, gulrot og smørsaus",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "Hvitvin passer godt til skreiens milde, fine smak og løfter både gulroten og den runde smørsausen med friskhet. Bestheim Schlossberg Grand Cru Riesling byr på en tørr og tydelig fruktighet, mens Peter Lauer Fass 8 Ayler Kupp Riesling Kabinett har en mykere, lett sødmefull stil som møter smørsausen særlig fint. Jean Leon Chardonnay er et rundere og mer fyldig valg, med en lunere karakter til potetene og sausen. Velg Riesling for friskhet og spenst, eller Chardonnay om du foretrekker en rikere og mykere vin.",
+    "meta": {
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9343,
+        "wineType": null,
+        "name": "Bestheim Schlossberg Grand Cru Riesling 2024",
+        "producer": "Bestheim",
+        "grape": null,
+        "region": "Alsace",
+        "country": "Frankrike",
+        "price": 250,
+        "code": "13625201",
+        "description": null
+      },
+      {
+        "score": 0.9343,
+        "wineType": null,
+        "name": "Peter Lauer Fass 8 Ayler Kupp Riesling Kabinett 2023",
+        "producer": "Peter Lauer",
+        "grape": null,
+        "region": "Mosel",
+        "country": "Tyskland",
+        "price": 415.8,
+        "code": "19369701",
+        "description": null
+      },
+      {
+        "score": 0.9343,
+        "wineType": null,
+        "name": "Jean Leon Chardonnay 2025",
+        "producer": "Jean León",
+        "grape": null,
+        "region": "Catalonia",
+        "country": "Spania",
+        "price": 199.9,
+        "code": "9361301",
+        "description": null
+      }
+    ]
+  },
+  {
+    "dish": "stekt skrei med brunet smør, poteter og ertepuré",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "Hvitvinens friske syre og fruktighet løfter den milde skreien og balanserer det nøttepregede brunede smøret, mens den også spiller fint mot ertepuréens sødme. Bestheim Schlossberg Grand Cru Riesling byr på en elegant, mineralsk stil med tydelig friskhet, mens Peller Family Reserve Riesling er et fruktigere og mer lettlikt valg. Ch. Bonnet Sauvignon Blanc Sémillon Réserve er rundere og mer urtepreget, og passer godt om du ønsker en mykere kontrast til smøret. Velg Riesling for spenst og friskhet, eller Bordeaux-blenden for en fyldigere og mer avrundet opplevelse.",
+    "meta": {
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9267,
+        "wineType": null,
+        "name": "Bestheim Schlossberg Grand Cru Riesling 2024",
+        "producer": "Bestheim",
+        "grape": null,
+        "region": "Alsace",
+        "country": "Frankrike",
+        "price": 250,
+        "code": "13625201",
+        "description": null
+      },
+      {
+        "score": 0.9267,
+        "wineType": null,
+        "name": "Ch. Bonnet Sauvignon Blanc Sémillon Réserve 2023",
+        "producer": "André Lurton",
+        "grape": null,
+        "region": "Bordeaux",
+        "country": "Frankrike",
+        "price": 250,
+        "code": "418001",
+        "description": null
+      },
+      {
+        "score": 0.9267,
+        "wineType": null,
+        "name": "Peller Family Reserve Riesling 2024",
+        "producer": "Peller Est.",
+        "grape": null,
+        "region": "Ontario",
+        "country": "Canada",
+        "price": 179.9,
+        "code": "19571301",
+        "description": null
+      }
+    ]
+  },
+  {
+    "dish": "sushi med laks, tunfisk og reker, soyasaus, wasabi og syltet ingefær",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "Hvitvin passer godt til sushiens delikate fisk og skalldyr, mens friskheten skjærer fint gjennom soyasausens umami og gir en behagelig kontrast til wasabi og syltet ingefær. Schlumberger Kitterlé Grand Cru Riesling byr på livlig friskhet og aromatisk eleganse, mens Ch. Bonnet Sauvignon Blanc Sémillon Réserve har en rundere, mer avrundet stil. Matua Lands and Legends Marlborough Sauvignon Blanc er det mest sprudlende og urtefriske valget, med tydelig sitruspreg. Velg Riesling for en elegant og frisk følgesvenn, Ch. Bonnet for mer fylde, eller Matua om du liker en ekstra aromatisk vin.",
+    "meta": {
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9218,
+        "wineType": null,
+        "name": "Schlumberger Kitterlé Grand Cru Riesling 2024",
+        "producer": "Dom. Schlumberger",
+        "grape": null,
+        "region": "Alsace",
+        "country": "Frankrike",
+        "price": 269.9,
+        "code": "7513501",
+        "description": null
+      },
+      {
+        "score": 0.9218,
+        "wineType": null,
+        "name": "Ch. Bonnet Sauvignon Blanc Sémillon Réserve 2023",
+        "producer": "André Lurton",
+        "grape": null,
+        "region": "Bordeaux",
+        "country": "Frankrike",
+        "price": 250,
+        "code": "418001",
+        "description": null
+      },
+      {
+        "score": 0.9218,
+        "wineType": null,
+        "name": "Matua Lands and Legends Marlborough Sauvignon Blanc 2025",
+        "producer": "Matua Wines",
+        "grape": null,
+        "region": "Marlborough",
+        "country": "New Zealand",
+        "price": 199.9,
+        "code": "1498501",
+        "description": null
+      }
+    ]
+  }
+]
