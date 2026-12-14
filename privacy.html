@@ -41,7 +41,7 @@
     <main class="first-section">
       <div class="container">
         <h1>Personvernerklæring</h1>
-        <p class="lead">Sist oppdatert: 29. oktober 2026</p>
+        <p class="lead">Sist oppdatert: 14. desember 2026</p>
 
         <div class="card" style="max-width: 860px">
           <h3>Om Savino</h3>
@@ -92,6 +92,18 @@
               <strong>Apple App Store / Google Play:</strong>
               Betalingsbehandling skjer utelukkende via App Store eller Google
               Play — Savino lagrer ikke betalingsinformasjon.
+            </li>
+            <li>
+              <strong>Firebase Crashlytics (Google):</strong> Hvis appen
+              krasjer eller bruker uvanlig lang tid på å starte, sendes en
+              feilrapport til Firebase Crashlytics slik at vi kan finne og
+              rette feilen. Rapporten inneholder teknisk informasjon som
+              telefonmodell, operativsystem- og appversjon, hvor i koden feilen
+              oppstod og hvor lang tid oppstarten tok, samt en tilfeldig
+              installasjons-ID. Den knyttes ikke til navn, e-postadresse eller
+              bruker-ID, og brukes ikke til reklame eller sporing.
+              Rapportene kan behandles av Google utenfor EU/EØS (USA) og slettes
+              automatisk etter 90 dager.
             </li>
             <li>
               <strong>Vinmonopolet / Systembolaget:</strong> Vinsøk bruker
@@ -179,7 +191,8 @@
 
           <h3 style="margin-top: 18px">Lagring og sikkerhet</h3>
           <p>
-            All data lagres i Google Firebase (EU/EØS). Kommunikasjon mellom
+            All data lagres i Google Firebase (EU/EØS), med unntak av
+            feilrapporter fra Firebase Crashlytics (se over). Kommunikasjon mellom
             appen og serverne er kryptert (HTTPS).
           </p>
 
