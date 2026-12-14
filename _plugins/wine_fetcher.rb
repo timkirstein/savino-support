@@ -90,7 +90,7 @@ module Savino
         [r['score'].to_f -
           DIVERSITY_PENALTY * repeat_use(r, home_country) -
           GRAPE_REPEAT_PENALTY * picked.count { |p| same_grape?(p, r) } -
-          COLOR_REPEAT_PENALTY * picked.count { |p| p['wineType'] == r['wineType'] },
+          COLOR_REPEAT_PENALTY * picked.count { |p| wine_type(p) && wine_type(p) == wine_type(r) },
          -i]
       end.first
       picked << choice
@@ -107,6 +107,11 @@ module Savino
     return 0 if home_country && rec.dig('wine', 'country').to_s == home_country.to_s
 
     @usage[wine_key(rec)]
+  end
+
+  # VM answers carry the colour in wine.wineType ("Rødvin", "Hvitvin", …).
+  def self.wine_type(rec)
+    rec['wineType'] || rec.dig('wine', 'wineType')
   end
 
   def self.first_grape(rec)
@@ -176,7 +181,7 @@ module Savino
       picks:    picks.map do |r|
         {
           name:     r.dig('wine', 'name'),
-          wineType: r['wineType'],
+          wineType: wine_type(r),
           score:    r['score'],
           region:   r.dig('wine', 'region'),
           country:  r.dig('wine', 'country'),
