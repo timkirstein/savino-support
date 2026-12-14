@@ -7,9 +7,9 @@ date: 2026-11-03
 category: Guide
 permalink: /blogg/vin-til-julemat/
 hero:
-  src: /assets/img/juleand.jpg
-  position: "50% 52%"
-  alt: "helstekt juleand med tyttebær og potetmos foran et juletre"
+  src: /assets/img/ribbe.jpg
+  position: "55% 62%"
+  alt: "ribbe med sprø svor, rødkål, kålrabistappe, poteter og tyttebær på et julebord"
   caption: "Julemiddagen samler fett, salt, søtt og syrlig på samme tallerken"
 courses:
   - title: "Forrett"
