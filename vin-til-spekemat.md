@@ -16,7 +16,7 @@ sections:
   - title: "Spekematfat"
     intro: "Spekeskinke, fenalår og morr med flatbrød, rømme og eggerøre. Tørr Riesling eller en lett, kjølig rødvin."
     posts:
-      - /blogg/vin-til-spekemat/
+      - /blogg/vin-til-spekematfat/
   - title: "Fenalår"
     intro: "Saltet og tørket lammelår med intens smak. Høy syre og frisk frukt, som Riesling eller Grüner Veltliner."
     posts:
