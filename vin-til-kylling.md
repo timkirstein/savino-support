@@ -14,20 +14,20 @@ hero:
   caption: "Kylling er et blankt lerret – det er sausen som velger vinen"
 sections:
   - title: "Kylling i ovn"
-    intro: "Helstekt kylling med urter og sitron passer til en Chardonnay med litt fylde eller en lett Pinot Noir."
+    intro: "Helstekt kylling med urter og sitron passer til en frisk, mineralsk hvitvin, som Chablis, Albariño eller Assyrtiko, eller en Chardonnay med litt mer fylde. Vil du ha rødt, er en lett Pinot Noir et godt valg."
     posts:
       - /blogg/vin-til-kylling-i-ovn/
   - title: "Grillet kylling"
-    intro: "Grillen gir røykpreg og marinaden krydder. En fruktig rosé, en Grenache eller en aromatisk hvitvin."
+    intro: "Grillen gir røykpreg og marinaden krydder. En Chardonnay med litt fylde, en aromatisk hvitvin som Sauvignon Blanc, eller en lett, fruktig rødvin som Pinot Noir eller Grenache."
     posts:
       - /blogg/vin-til-grillet-kylling/
   - title: "Kyllinggryte"
-    intro: "Fløte og sopp vil ha en fyldig, frisk Chardonnay. Gryte på rødvin, som coq au vin, vil ha samme vin i glasset."
+    intro: "Gryte på rødvin, som coq au vin, vil ha en lett, fruktig rødvin som Pinot Noir, Beaujolais eller Grenache, gjerne den samme vinen som i gryta. Fløtegryte med sopp vil heller ha en fyldig, frisk Chardonnay."
     posts:
       - /blogg/vin-til-kyllinggryte/
       - /blogg/vin-til-coq-au-vin/
   - title: "Kyllingspyd"
-    intro: "Spyd med yoghurt, sitron og urter er friske og lette. En tørr rosé eller en frisk hvitvin fra Middelhavet."
+    intro: "Spyd med yoghurt, sitron og urter er friske og lette. En frisk, aromatisk hvitvin, som Sauvignon Blanc, Riesling eller en hvit blend fra Alsace."
     posts:
       - /blogg/vin-til-kyllingspyd/
   - title: "Krydret kylling"

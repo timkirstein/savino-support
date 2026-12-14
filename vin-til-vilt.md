@@ -33,7 +33,7 @@ sections:
       - /blogg/vin-til-rypebryst/
       - /blogg/vin-til-fasan-med-flotesaus/
   - title: "Villsvin og viltgryte"
-    intro: "Langtidskokt og kraftig. En fyldig, krydret rødvin med moden frukt."
+    intro: "Langtidskokt og kraftig. En fyldig, krydret rødvin med moden frukt, som Malbec eller Cabernet Sauvignon, eller en Pinot Noir med god syre."
     posts:
       - /blogg/vin-til-villsvingryte/
       - /blogg/vin-til-viltburger-med-tyttebaer/

@@ -18,7 +18,7 @@ sections:
     posts:
       - /blogg/vin-til-lammelar/
   - title: "Lammecarré"
-    intro: "Rosa, mørt og elegant. En rødvin med finesse, som Bordeaux, Rioja eller Syrah fra nordlige Rhône."
+    intro: "Rosa, mørt og elegant. En rødvin med finesse, som Bordeaux, Tempranillo fra Rioja eller Ribera del Duero, eller Syrah fra nordlige Rhône."
     posts:
       - /blogg/vin-til-lammecarre-med-rosmarin/
   - title: "Lammeskank"
