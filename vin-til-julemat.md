@@ -18,6 +18,15 @@ courses:
       - name: "Gravlaks"
         wine: "Champagne og tørr musserende, tørr Riesling eller Chablis. Halvtørr Riesling hvis sennepssausen er søt."
         url: /blogg/vin-til-gravlaks/
+      - name: "Spekematfat"
+        wine: "Tørr Riesling med høy syre, eller lett Gamay eller Pinot Noir med lite tannin."
+        url: /blogg/vin-til-spekematfat/
+      - name: "Fenalår"
+        wine: "Tørr Riesling eller Grüner Veltliner med høy syre og frisk frukt."
+        url: /blogg/vin-til-fenalar/
+      - name: "Rakfisk"
+        wine: "Grüner Veltliner eller Sauvignon Blanc med høy syre, tydelig aroma og ingen eik."
+        url: /blogg/vin-til-rakfisk/
   - title: "Hovedretter"
     intro: "Hver landsdel har sin julemiddag. Felles for dem alle: frisk syre og lite tannin gjør vinen allsidig."
     dishes:
@@ -39,6 +48,9 @@ courses:
       - name: "Kalkun med kastanjefyll"
         wine: "Fruktig, men balansert vin med nøtteaktig dybde og god syre."
         url: /blogg/vin-til-kalkun-med-kastanjefyll/
+      - name: "Reinsdyrstek"
+        wine: "Pinot Noir fra Burgund eller en annen elegant rødvin med frisk syre og myke tanniner."
+        url: /blogg/vin-til-reinsdyrstek/
   - title: "Dessert og ost"
     intro: "Vinen bør være minst like søt som desserten, ellers virker den tynn og sur."
     dishes:
