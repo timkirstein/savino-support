@@ -20,7 +20,7 @@ sections:
       - /blogg/vin-til-mont-dor/
   - title: "Hard og halvfast ost"
     intro: "Lagret gouda, comté, parmesan og norsk hvitost tåler mer kraft."
-    text: "Jo eldre og hardere osten er, desto mer tåler den. Ung, mild hvitost passer til en frisk hvitvin, mens lagret comté, gruyère og gouda passer til en fyldig hvitvin fra Jura eller en moden rødvin. Parmesan og lagret pecorino er salte og krystallinske, og passer til italiensk rødvin som Chianti eller Barolo. Til smeltet ost i raclette og fondue er en frisk hvitvin fra Alpene klassikeren."
+    text: "Jo eldre og hardere osten er, desto mer tåler den. Ung, mild hvitost passer til en frisk hvitvin, mens lagret comté, gruyère og gouda passer til en fyldig Chardonnay fra Jura eller Burgund, eller en lett Pinot Noir. Parmesan og lagret pecorino er salte og krystallinske, og tåler også italiensk rødvin som Chianti eller Barolo. Til smeltet ost i raclette og fondue er en frisk hvitvin fra Alpene klassikeren."
     posts:
       - /blogg/vin-til-lagret-ost/
       - /blogg/vin-til-raclette/
@@ -31,7 +31,7 @@ sections:
       - /blogg/vin-til-blamuggost/
   - title: "Geitost"
     intro: "Fersk, syrlig chèvre vil ha Sauvignon Blanc – brunost er en helt annen historie."
-    text: "Fersk geitost er syrlig, frisk og urteaktig, og den klassiske kombinasjonen er Sauvignon Blanc fra Loire, som Sancerre. Lagret geitost tåler litt mer fylde, som en Chenin Blanc. Brunost er karamellaktig og søt, og passer best til en søt eller oksidativ vin, som tawny portvin eller en søt sherry."
+    text: "Fersk geitost er syrlig, frisk og urteaktig, og den klassiske kombinasjonen er Sauvignon Blanc fra Loire, som Sancerre. Lagret geitost tåler litt mer fylde, som en Chenin Blanc eller en frisk Chardonnay, og til rødbeter og geitost passer også en lett Beaujolais. Brunost er karamellaktig og søt, og passer best til en søt eller oksidativ vin, som tawny portvin eller en søt sherry."
     posts:
       - /blogg/vin-til-rodbetcarpaccio-med-geitost/
       - /blogg/vin-til-rotgronnsaksgrateng-med-geitost/
