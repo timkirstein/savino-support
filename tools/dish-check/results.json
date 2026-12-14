@@ -1,0 +1,2775 @@
+[
+  {
+    "dish": "tapas med chorizo, serranoskinke, manchego, oliven, patatas bravas med aioli og gambas al ajillo",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "Sterkvin og rødvin passer godt til tapasens salte spekemat, fyldige manchego og krydrede retter, samtidig som de kan møte den hvitløkssmakende sjømatens intensitet på hver sin måte. Manzanilla Alegria byr på en tørr, frisk og saltpreget stil som løfter oliven og gambas al ajillo, mens Marqués de la Concordia Tempranillo Rioja Santiago Segundo Año er rundere og fruktig med god tyngde til chorizo og patatas bravas. Tempore Garnacha Altos de Cascán er det saftigere, mykere rødvinsvalget, med frukt som spiller fint mot både skinke og aioli. Velg manzanilla for en frisk og særpreget kontrast, tempranillo for mer struktur, eller garnacha for en lettdrikkelig og fruktig følgesvenn.",
+    "meta": {
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.8755999999999999,
+        "wineType": null,
+        "name": "Manzanilla Alegria",
+        "producer": "Williams & Humbert",
+        "grape": null,
+        "region": "Andalucia",
+        "country": "Spania",
+        "price": 209.9,
+        "code": "21017401",
+        "description": null
+      },
+      {
+        "score": 0.7589606478731198,
+        "wineType": null,
+        "name": "Marqués de la Concordia Tempranillo Rioja Santiago Segundo Año 2023",
+        "producer": "Marq. de la Concordia",
+        "grape": null,
+        "region": "Rioja",
+        "country": "Spania",
+        "price": 147.9,
+        "code": "1109101",
+        "description": null
+      },
+      {
+        "score": 0.7588725121614279,
+        "wineType": null,
+        "name": "Tempore Garnacha Altos de Cascán 2024",
+        "producer": "Bodegas Tempore",
+        "grape": null,
+        "region": "Aragon",
+        "country": "Spania",
+        "price": 128,
+        "code": "16275001",
+        "description": null
+      }
+    ],
+    "raw": {
+      "success": true,
+      "introText": "Sterkvin og rødvin passer godt til tapasens salte spekemat, fyldige manchego og krydrede retter, samtidig som de kan møte den hvitløkssmakende sjømatens intensitet på hver sin måte. Manzanilla Alegria byr på en tørr, frisk og saltpreget stil som løfter oliven og gambas al ajillo, mens Marqués de la Concordia Tempranillo Rioja Santiago Segundo Año er rundere og fruktig med god tyngde til chorizo og patatas bravas. Tempore Garnacha Altos de Cascán er det saftigere, mykere rødvinsvalget, med frukt som spiller fint mot både skinke og aioli. Velg manzanilla for en frisk og særpreget kontrast, tempranillo for mer struktur, eller garnacha for en lettdrikkelig og fruktig følgesvenn.",
+      "recommendations": [
+        {
+          "wine": {
+            "code": "21017401",
+            "name": "Manzanilla Alegria",
+            "producer": "Williams & Humbert",
+            "price": 209.9,
+            "grapes": [
+              "Druer"
+            ],
+            "region": "Andalucia",
+            "country": "Spania",
+            "analyzedProfile": {
+              "body": 0.55,
+              "acidity": 0.08,
+              "tannin": 0.08,
+              "sweetness": 0.09,
+              "oak": 0.03,
+              "fruit_ripeness": 0.45,
+              "alcohol_heat": 0.75
+            },
+            "url": "https://www.vinmonopolet.no/p/21017401",
+            "imageUrl": "https://bilder.vinmonopolet.no/cache/300x300-0/21017401-1.jpg",
+            "wineType": "Sterkvin",
+            "recommendedPairings": [
+              "blåskjell dampet i hvitvin",
+              "grillet sjøkreps",
+              "svinestek",
+              "modnet manchego"
+            ],
+            "baseScore": 1,
+            "colorBonus": 0.020000000000000004,
+            "grapeBonus": 0,
+            "appliedBonus": 0.03560000000000001
+          },
+          "score": 0.8755999999999999,
+          "motivation": "En elegant og frisk Manzanilla laget på Palomino Fino, med aromaer av flor, mandler, kamille og sjømineraler. Passer utmerket til marinerte reker, blåskjell dampet i hvitvin og modnet manchego med olivenolje.",
+          "breakdown": [
+            {
+              "axis": "body",
+              "wineValue": 0.55,
+              "min": 0.33,
+              "max": null,
+              "target": 0.665,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.10000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "acidity",
+              "wineValue": 0.08,
+              "min": 0.51,
+              "max": null,
+              "target": 0.69,
+              "withinRange": false,
+              "withinPolicy": false,
+              "weight": 0.30000000000000004,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "tannin",
+              "wineValue": 0.08,
+              "min": 0,
+              "max": null,
+              "target": 0.5,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.14000000000000004,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "sweetness",
+              "wineValue": 0.09,
+              "min": 0,
+              "max": 0.55,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.12000000000000001,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "oak",
+              "wineValue": 0.03,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.060000000000000005,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "fruit_ripeness",
+              "wineValue": 0.45,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.18000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "alcohol_heat",
+              "wineValue": 0.75,
+              "min": null,
+              "max": 0.85,
+              "target": 0.77,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.10000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            }
+          ],
+          "isBeer": false
+        },
+        {
+          "wine": {
+            "code": "1109101",
+            "name": "Marqués de la Concordia Tempranillo Rioja Santiago Segundo Año 2023",
+            "producer": "Marq. de la Concordia",
+            "vintage": 2023,
+            "price": 147.9,
+            "grapes": [
+              "Tempranillo (Tinto del Pais)"
+            ],
+            "region": "Rioja",
+            "country": "Spania",
+            "analyzedProfile": {
+              "body": 0.68,
+              "acidity": 0.75,
+              "tannin": 0.48,
+              "sweetness": 0.09,
+              "oak": 0.55,
+              "fruit_ripeness": 0.58,
+              "alcohol_heat": 0.65
+            },
+            "url": "https://www.vinmonopolet.no/p/1109101",
+            "imageUrl": "https://bilder.vinmonopolet.no/cache/300x300-0/1109101-1.jpg",
+            "wineType": "Rødvin",
+            "recommendedPairings": [
+              "grillet svinekam",
+              "grillet lam",
+              "lammeskank"
+            ],
+            "baseScore": 0.9985259115463412,
+            "colorBonus": 0.04000000000000001,
+            "grapeBonus": 0.031200000000000002,
+            "appliedBonus": 0.08680000000000002
+          },
+          "score": 0.7589606478731198,
+          "motivation": "En ungdommelig Tempranillo fra Rioja med preg av modne mørke bær, bringebær, vanilje og et hint av tobakk og urter. Passer utmerket til grillet lam, svinefilet med urter og kyllingbryst med ovnsbakte grønnsaker.",
+          "breakdown": [
+            {
+              "axis": "body",
+              "wineValue": 0.68,
+              "min": 0.33,
+              "max": null,
+              "target": 0.665,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.10000000000000002,
+              "penalty": 0.0014740884536588023,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0.01474088453658802,
+              "weightedPenalty": 0.0014740884536588023
+            },
+            {
+              "axis": "acidity",
+              "wineValue": 0.75,
+              "min": 0.51,
+              "max": null,
+              "target": 0.69,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.30000000000000004,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "tannin",
+              "wineValue": 0.48,
+              "min": 0,
+              "max": null,
+              "target": 0.5,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.14000000000000004,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "sweetness",
+              "wineValue": 0.09,
+              "min": 0,
+              "max": 0.55,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.12000000000000001,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "oak",
+              "wineValue": 0.55,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.060000000000000005,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "fruit_ripeness",
+              "wineValue": 0.58,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.18000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "alcohol_heat",
+              "wineValue": 0.65,
+              "min": null,
+              "max": 0.85,
+              "target": 0.77,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.10000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            }
+          ],
+          "isBeer": false
+        },
+        {
+          "wine": {
+            "code": "16275001",
+            "name": "Tempore Garnacha Altos de Cascán 2024",
+            "producer": "Bodegas Tempore",
+            "vintage": 2023,
+            "price": 128,
+            "grapes": [
+              "Garnacha"
+            ],
+            "region": "Aragon",
+            "country": "Spania",
+            "analyzedProfile": {
+              "body": 0.6,
+              "acidity": 0.67,
+              "tannin": 0.48,
+              "sweetness": 0.09,
+              "oak": 0.03,
+              "fruit_ripeness": 0.6,
+              "alcohol_heat": 0.55
+            },
+            "url": "https://www.vinmonopolet.no/p/16275001",
+            "imageUrl": "https://bilder.vinmonopolet.no/cache/300x300-0/16275001-1.jpg",
+            "wineType": "Rødvin",
+            "recommendedPairings": [
+              "kyllingbryst med urter",
+              "grillet svinefilet",
+              "biff med peppersaus",
+              "oksegryte"
+            ],
+            "baseScore": 0.9983979560996342,
+            "colorBonus": 0.04000000000000001,
+            "grapeBonus": 0.031200000000000002,
+            "appliedBonus": 0.08680000000000002
+          },
+          "score": 0.7588725121614279,
+          "motivation": "En saftig og fruktig Garnacha med aromaer av mørke og røde bær, fiol, lakris og svale urter. Passer godt til grillet laks, kyllingbryst med urter og biff.",
+          "breakdown": [
+            {
+              "axis": "body",
+              "wineValue": 0.6,
+              "min": 0.33,
+              "max": null,
+              "target": 0.665,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.10000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "acidity",
+              "wineValue": 0.67,
+              "min": 0.51,
+              "max": null,
+              "target": 0.69,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.30000000000000004,
+              "penalty": 0.001602043900365783,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0.005340146334552609,
+              "weightedPenalty": 0.001602043900365783
+            },
+            {
+              "axis": "tannin",
+              "wineValue": 0.48,
+              "min": 0,
+              "max": null,
+              "target": 0.5,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.14000000000000004,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "sweetness",
+              "wineValue": 0.09,
+              "min": 0,
+              "max": 0.55,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.12000000000000001,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "oak",
+              "wineValue": 0.03,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.060000000000000005,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "fruit_ripeness",
+              "wineValue": 0.6,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.18000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "alcohol_heat",
+              "wineValue": 0.55,
+              "min": null,
+              "max": 0.85,
+              "target": 0.77,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.10000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            }
+          ],
+          "isBeer": false
+        }
+      ],
+      "meta": {
+        "vmCandidatesCount": 108,
+        "rankedCount": 3,
+        "elapsedMs": 8440,
+        "rankingStats": {
+          "totalCandidates": 108,
+          "scoredCandidates": 108,
+          "skippedMissingCategory": 0,
+          "skippedMissingRegion": 0,
+          "skippedNoSubregionProfile": 0,
+          "skippedMissingStyleProfile": 0,
+          "perWineProfile": 108
+        },
+        "drinkMeta": {
+          "primary": "rødvin",
+          "secondary": "sterkvin",
+          "slotDistribution": {
+            "rødvin": 2,
+            "sterkvin": 1
+          },
+          "excluded": [
+
+          ],
+          "primaryDrinkType": "wine",
+          "fallbackUsed": {
+          },
+          "categoryWarnings": [
+
+          ]
+        },
+        "dishAnalysis": {
+          "isDessert": false,
+          "sauceSweetness": 0.1,
+          "sauceConcentration": 0.25,
+          "cuisineSignals": {
+            "spicy": 0.45,
+            "fatty": 0.75,
+            "salty": 0.8,
+            "sweet": 0.15,
+            "acidic": 0.35,
+            "umami": 0.8,
+            "smoky": 0.35,
+            "herbal": 0.35,
+            "bitter": 0.1
+          },
+          "sauceStyle": "herb",
+          "proteinType": "mixed",
+          "preparationType": "fried",
+          "pairingIntent": "contrast"
+        },
+        "requiredProfile": {
+          "body": {
+            "min": 0.33,
+            "max": null
+          },
+          "acidity": {
+            "min": 0.51,
+            "max": null
+          },
+          "tannin": {
+            "min": 0,
+            "max": null
+          },
+          "sweetness": {
+            "min": 0,
+            "max": 0.55
+          },
+          "oak": {
+            "min": null,
+            "max": null
+          },
+          "fruit_ripeness": {
+            "min": null,
+            "max": null
+          },
+          "alcohol_heat": {
+            "min": null,
+            "max": 0.85
+          }
+        },
+        "firestoreFallback": true
+      }
+    }
+  },
+  {
+    "dish": "tapasbord med jamón serrano, chorizo, manchego, oliven, mandler og gambas al ajillo",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "Hvitvin og rødvin passer begge godt til tapasbordet: friskheten i hvitvin løfter de hvitløksduftende rekene og salte oliven, mens rødvinens fruktighet møter chorizo, jamón og manchego. Fillaboa Albariño byr på en livlig, sitruspreget stil som særlig kler sjømat og salt snacks, mens Delampa Mr. Jenares Verdejo har et rundere, urtefriskt preg som spiller fint med både oliven og mandler. Tempore Garnacha Altos de Cascán er det mykere, fruktige valget for deg som vil lene deg inn i de krydrede kjøttsmakene og osten. Velg hvitvin for et friskere og lettere uttrykk, eller Garnacha for mer varme og bærpreg.",
+    "meta": {
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9268,
+        "wineType": null,
+        "name": "Fillaboa Albariño 2023",
+        "producer": "Granja Fillaboa",
+        "grape": null,
+        "region": "Galicia",
+        "country": "Spania",
+        "price": 250,
+        "code": "3037901",
+        "description": null
+      },
+      {
+        "score": 0.9268,
+        "wineType": null,
+        "name": "Delampa Mr. Jenares Verdejo",
+        "producer": "Bod. Delampa",
+        "grape": null,
+        "region": null,
+        "country": "Spania",
+        "price": 189.5,
+        "code": "17866501",
+        "description": null
+      },
+      {
+        "score": 0.9268,
+        "wineType": null,
+        "name": "Tempore Garnacha Altos de Cascán 2024",
+        "producer": "Bodegas Tempore",
+        "grape": null,
+        "region": "Aragon",
+        "country": "Spania",
+        "price": 128,
+        "code": "16275001",
+        "description": null
+      }
+    ],
+    "raw": {
+      "success": true,
+      "introText": "Hvitvin og rødvin passer begge godt til tapasbordet: friskheten i hvitvin løfter de hvitløksduftende rekene og salte oliven, mens rødvinens fruktighet møter chorizo, jamón og manchego. Fillaboa Albariño byr på en livlig, sitruspreget stil som særlig kler sjømat og salt snacks, mens Delampa Mr. Jenares Verdejo har et rundere, urtefriskt preg som spiller fint med både oliven og mandler. Tempore Garnacha Altos de Cascán er det mykere, fruktige valget for deg som vil lene deg inn i de krydrede kjøttsmakene og osten. Velg hvitvin for et friskere og lettere uttrykk, eller Garnacha for mer varme og bærpreg.",
+      "recommendations": [
+        {
+          "wine": {
+            "code": "3037901",
+            "name": "Fillaboa Albariño 2023",
+            "producer": "Granja Fillaboa",
+            "vintage": 2023,
+            "price": 250,
+            "grapes": [
+              "Albariño"
+            ],
+            "region": "Galicia",
+            "country": "Spania",
+            "analyzedProfile": {
+              "body": 0.6,
+              "acidity": 0.83,
+              "tannin": null,
+              "sweetness": 0.06,
+              "oak": 0.02,
+              "fruit_ripeness": 0.58,
+              "alcohol_heat": 0.55
+            },
+            "url": "https://www.vinmonopolet.no/p/3037901",
+            "imageUrl": "https://bilder.vinmonopolet.no/cache/300x300-0/3037901-1.jpg",
+            "wineType": "Hvitvin",
+            "recommendedPairings": [
+              "grillede reker med sitron",
+              "blåskjell dampet i hvitvin",
+              "ovnsbakt torsk med urter",
+              "grillet sjøørret med sitron"
+            ],
+            "baseScore": 1,
+            "colorBonus": 0.04000000000000001,
+            "grapeBonus": 0.031200000000000002,
+            "appliedBonus": 0.08680000000000002
+          },
+          "score": 0.9268,
+          "motivation": "En ung, slank Albariño med aromaer av fersken, ananas og sitrus, god konsentrasjon og en frisk avslutning. Passer godt til grillede reker med sitron, blåskjell dampet i hvitvin, ovnsbakt torsk med urter og grillet sjøørret med sitron.",
+          "breakdown": [
+            {
+              "axis": "body",
+              "wineValue": 0.6,
+              "min": 0.35,
+              "max": null,
+              "target": 0.675,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.12,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "acidity",
+              "wineValue": 0.83,
+              "min": 0.47,
+              "max": null,
+              "target": 0.6499999999999999,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.36,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "tannin",
+              "wineValue": 0,
+              "min": 0,
+              "max": 0.5,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.12,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "sweetness",
+              "wineValue": 0.06,
+              "min": 0,
+              "max": null,
+              "target": 0.12,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.1,
+              "penalty": 0.005536581953846743,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0.055365819538467434,
+              "weightedPenalty": 0.005536581953846743
+            },
+            {
+              "axis": "oak",
+              "wineValue": 0.02,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.06,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "fruit_ripeness",
+              "wineValue": 0.58,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.09,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "alcohol_heat",
+              "wineValue": 0.55,
+              "min": null,
+              "max": 0.62,
+              "target": 0.54,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.15,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            }
+          ],
+          "isBeer": false
+        },
+        {
+          "wine": {
+            "code": "17866501",
+            "name": "Delampa Mr. Jenares Verdejo",
+            "producer": "Bod. Delampa",
+            "vintage": 2023,
+            "price": 189.5,
+            "grapes": [
+              "Verdejo"
+            ],
+            "country": "Spania",
+            "analyzedProfile": {
+              "body": 0.4,
+              "acidity": 0.67,
+              "tannin": null,
+              "sweetness": 0.09,
+              "oak": 0.02,
+              "fruit_ripeness": 0.46,
+              "alcohol_heat": 0.45
+            },
+            "url": "https://www.vinmonopolet.no/p/17866501",
+            "imageUrl": "https://bilder.vinmonopolet.no/cache/300x300-0/17866501-1.jpg",
+            "wineType": "Hvitvin",
+            "recommendedPairings": [
+              "reker med sitron",
+              "blåskjell dampet i hvitvin",
+              "grillet sjøkreps",
+              "lettsaltet torsk"
+            ],
+            "baseScore": 1,
+            "colorBonus": 0.04000000000000001,
+            "grapeBonus": 0.031200000000000002,
+            "appliedBonus": 0.08680000000000002
+          },
+          "score": 0.9268,
+          "motivation": "En aromatisk Verdejo med florale toner, grønne epler og frisk syre. Passer utmerket til reker med sitron, blåskjell eller lettsaltet torsk.",
+          "breakdown": [
+            {
+              "axis": "body",
+              "wineValue": 0.4,
+              "min": 0.35,
+              "max": null,
+              "target": 0.675,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.12,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "acidity",
+              "wineValue": 0.67,
+              "min": 0.47,
+              "max": null,
+              "target": 0.6499999999999999,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.36,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "tannin",
+              "wineValue": 0,
+              "min": 0,
+              "max": 0.5,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.12,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "sweetness",
+              "wineValue": 0.09,
+              "min": 0,
+              "max": null,
+              "target": 0.12,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.1,
+              "penalty": 0.001589965645672506,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0.01589965645672506,
+              "weightedPenalty": 0.001589965645672506
+            },
+            {
+              "axis": "oak",
+              "wineValue": 0.02,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.06,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "fruit_ripeness",
+              "wineValue": 0.46,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.09,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "alcohol_heat",
+              "wineValue": 0.45,
+              "min": null,
+              "max": 0.62,
+              "target": 0.54,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.15,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            }
+          ],
+          "isBeer": false
+        },
+        {
+          "wine": {
+            "code": "16275001",
+            "name": "Tempore Garnacha Altos de Cascán 2024",
+            "producer": "Bodegas Tempore",
+            "vintage": 2023,
+            "price": 128,
+            "grapes": [
+              "Garnacha"
+            ],
+            "region": "Aragon",
+            "country": "Spania",
+            "analyzedProfile": {
+              "body": 0.6,
+              "acidity": 0.67,
+              "tannin": 0.48,
+              "sweetness": 0.09,
+              "oak": 0.03,
+              "fruit_ripeness": 0.6,
+              "alcohol_heat": 0.55
+            },
+            "url": "https://www.vinmonopolet.no/p/16275001",
+            "imageUrl": "https://bilder.vinmonopolet.no/cache/300x300-0/16275001-1.jpg",
+            "wineType": "Rødvin",
+            "recommendedPairings": [
+              "kyllingbryst med urter",
+              "grillet svinefilet",
+              "biff med peppersaus",
+              "oksegryte"
+            ],
+            "baseScore": 1,
+            "colorBonus": 0.04000000000000001,
+            "grapeBonus": 0.031200000000000002,
+            "appliedBonus": 0.08680000000000002
+          },
+          "score": 0.9268,
+          "motivation": "En saftig og fruktig Garnacha med aromaer av mørke og røde bær, fiol, lakris og svale urter. Passer godt til grillet laks, kyllingbryst med urter og biff.",
+          "breakdown": [
+            {
+              "axis": "body",
+              "wineValue": 0.6,
+              "min": 0.35,
+              "max": null,
+              "target": 0.675,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.12,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "acidity",
+              "wineValue": 0.67,
+              "min": 0.47,
+              "max": null,
+              "target": 0.6499999999999999,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.36,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "tannin",
+              "wineValue": 0.48,
+              "min": 0,
+              "max": 0.5,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.12,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "sweetness",
+              "wineValue": 0.09,
+              "min": 0,
+              "max": null,
+              "target": 0.12,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.1,
+              "penalty": 0.001589965645672506,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0.01589965645672506,
+              "weightedPenalty": 0.001589965645672506
+            },
+            {
+              "axis": "oak",
+              "wineValue": 0.03,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.06,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "fruit_ripeness",
+              "wineValue": 0.6,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.09,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "alcohol_heat",
+              "wineValue": 0.55,
+              "min": null,
+              "max": 0.62,
+              "target": 0.54,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.15,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            }
+          ],
+          "isBeer": false
+        }
+      ],
+      "meta": {
+        "vmCandidatesCount": 160,
+        "rankedCount": 3,
+        "elapsedMs": 9298,
+        "rankingStats": {
+          "totalCandidates": 160,
+          "scoredCandidates": 160,
+          "skippedMissingCategory": 0,
+          "skippedMissingRegion": 0,
+          "skippedNoSubregionProfile": 0,
+          "skippedMissingStyleProfile": 0,
+          "perWineProfile": 160
+        },
+        "drinkMeta": {
+          "primary": "hvitvin",
+          "secondary": "rødvin",
+          "slotDistribution": {
+            "hvitvin": 2,
+            "rødvin": 1
+          },
+          "excluded": [
+
+          ],
+          "primaryDrinkType": "wine",
+          "fallbackUsed": {
+          },
+          "categoryWarnings": [
+
+          ]
+        },
+        "dishAnalysis": {
+          "isDessert": false,
+          "sauceSweetness": 0.05,
+          "sauceConcentration": 0.2,
+          "cuisineSignals": {
+            "spicy": 0.35,
+            "fatty": 0.7,
+            "salty": 0.8,
+            "sweet": 0.1,
+            "acidic": 0.25,
+            "umami": 0.8,
+            "smoky": 0.35,
+            "herbal": 0.25,
+            "bitter": 0.1
+          },
+          "sauceStyle": "herb",
+          "proteinType": "mixed",
+          "preparationType": "sauteed",
+          "pairingIntent": "contrast"
+        },
+        "requiredProfile": {
+          "body": {
+            "min": 0.35,
+            "max": null
+          },
+          "acidity": {
+            "min": 0.47,
+            "max": null
+          },
+          "tannin": {
+            "min": 0,
+            "max": 0.5
+          },
+          "sweetness": {
+            "min": 0,
+            "max": null
+          },
+          "oak": {
+            "min": null,
+            "max": null
+          },
+          "fruit_ripeness": {
+            "min": null,
+            "max": null
+          },
+          "alcohol_heat": {
+            "min": null,
+            "max": 0.62
+          }
+        },
+        "firestoreFallback": true
+      }
+    }
+  },
+  {
+    "dish": "crispy duck med pannekaker, agurk, vårløk og hoisinsaus",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "Rødvin passer godt til sprø and og den sødmefulle hoisinsausen, der fruktighet og krydder kan møte rettens rike smaker uten å overdøve dem. Cave de Tain Syrah Première Note og François Villard l'Appel des Sereines Syrah byr begge på syrahens mørke frukt og krydrede preg, mens Villard gjerne oppleves som mer nyansert og uttrykksfull. Giordano Primitivo di Manduria har en rundere, sødmefull fruktighet som spiller særlig fint med hoisinsausen. Velg syrah om du ønsker mer krydder og friskhet, eller primitivo for en mykere og fyldigere stil.",
+    "meta": {
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.8543168633033474,
+        "wineType": null,
+        "name": "Cave de Tain Syrah Première Note 2021",
+        "producer": "Cave de Tain l'Hermitage",
+        "grape": null,
+        "region": "Rhône",
+        "country": "Frankrike",
+        "price": 209.9,
+        "code": "10379101",
+        "description": null
+      },
+      {
+        "score": 0.8475458144824123,
+        "wineType": null,
+        "name": "François Villard l'Appel des Sereines Syrah 2022",
+        "producer": "François Villard",
+        "grape": null,
+        "region": null,
+        "country": "Frankrike",
+        "price": 260.9,
+        "code": "1846101",
+        "description": null
+      },
+      {
+        "score": 0.8441122496697199,
+        "wineType": null,
+        "name": "Giordano Primitivo di Manduria 2022",
+        "producer": "Giordano",
+        "grape": null,
+        "region": "Puglia",
+        "country": "Italia",
+        "price": 169.9,
+        "code": "1471601",
+        "description": null
+      }
+    ],
+    "raw": {
+      "success": true,
+      "introText": "Rødvin passer godt til sprø and og den sødmefulle hoisinsausen, der fruktighet og krydder kan møte rettens rike smaker uten å overdøve dem. Cave de Tain Syrah Première Note og François Villard l'Appel des Sereines Syrah byr begge på syrahens mørke frukt og krydrede preg, mens Villard gjerne oppleves som mer nyansert og uttrykksfull. Giordano Primitivo di Manduria har en rundere, sødmefull fruktighet som spiller særlig fint med hoisinsausen. Velg syrah om du ønsker mer krydder og friskhet, eller primitivo for en mykere og fyldigere stil.",
+      "recommendations": [
+        {
+          "wine": {
+            "code": "10379101",
+            "name": "Cave de Tain Syrah Première Note 2021",
+            "producer": "Cave de Tain l'Hermitage",
+            "vintage": 2021,
+            "price": 209.9,
+            "grapes": [
+              "Syrah"
+            ],
+            "region": "Rhône",
+            "country": "Frankrike",
+            "analyzedProfile": {
+              "body": 0.68,
+              "acidity": 0.58,
+              "tannin": 0.65,
+              "sweetness": 0.09,
+              "oak": 0.02,
+              "fruit_ripeness": 0.6,
+              "alcohol_heat": 0.5
+            },
+            "url": "https://www.vinmonopolet.no/p/10379101",
+            "imageUrl": "https://bilder.vinmonopolet.no/cache/300x300-0/10379101-1.jpg",
+            "wineType": "Rødvin",
+            "recommendedPairings": [
+              "kylling med urter",
+              "grillet svinefilet",
+              "grillet lam",
+              "lammeskank",
+              "rype",
+              "andebryst"
+            ],
+            "baseScore": 0.9691867420277945,
+            "colorBonus": 0.045000000000000005,
+            "grapeBonus": 0.0304,
+            "appliedBonus": 0.09060000000000001
+          },
+          "score": 0.8543168633033474,
+          "motivation": "En ungdommelig og fruktig Syrah med preg av modne bær, pepper og et hint av urter. Passer utmerket til grillet lam, lammeskank, kylling med urter og rype.",
+          "breakdown": [
+            {
+              "axis": "body",
+              "wineValue": 0.68,
+              "min": 0.55,
+              "max": null,
+              "target": 0.775,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.30000000000000004,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "acidity",
+              "wineValue": 0.58,
+              "min": 0.44,
+              "max": null,
+              "target": 0.62,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.18000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "tannin",
+              "wineValue": 0.65,
+              "min": 0.08,
+              "max": null,
+              "target": 0.54,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.16000000000000003,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "sweetness",
+              "wineValue": 0.09,
+              "min": 0.21,
+              "max": null,
+              "target": 0.32999999999999996,
+              "withinRange": false,
+              "withinPolicy": false,
+              "weight": 0.08000000000000002,
+              "penalty": 0.024721565368314644,
+              "outsidePenaltyRaw": 0.30901956710393297,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0.024721565368314644
+            },
+            {
+              "axis": "oak",
+              "wineValue": 0.02,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "fruit_ripeness",
+              "wineValue": 0.6,
+              "min": 0.6,
+              "max": null,
+              "target": 0.72,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.12000000000000001,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "alcohol_heat",
+              "wineValue": 0.5,
+              "min": null,
+              "max": 0.43,
+              "target": 0.35,
+              "withinRange": false,
+              "withinPolicy": false,
+              "weight": 0.08000000000000002,
+              "penalty": 0.006091692603890813,
+              "outsidePenaltyRaw": 0.07614615754863516,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0.006091692603890813
+            }
+          ],
+          "isBeer": false
+        },
+        {
+          "wine": {
+            "code": "1846101",
+            "name": "François Villard l'Appel des Sereines Syrah 2022",
+            "producer": "François Villard",
+            "vintage": 2022,
+            "price": 260.9,
+            "grapes": [
+              "Syrah"
+            ],
+            "country": "Frankrike",
+            "analyzedProfile": {
+              "body": 0.68,
+              "acidity": 0.58,
+              "tannin": 0.48,
+              "sweetness": 0.09,
+              "oak": 0.1,
+              "fruit_ripeness": 0.6,
+              "alcohol_heat": 0.5
+            },
+            "url": "https://www.vinmonopolet.no/p/1846101",
+            "imageUrl": "https://bilder.vinmonopolet.no/cache/300x300-0/1846101-1.jpg",
+            "wineType": "Rødvin",
+            "recommendedPairings": [
+              "biff med peppersaus",
+              "oksegryte",
+              "grillet lam",
+              "lammeskank",
+              "rype",
+              "andebryst"
+            ],
+            "baseScore": 0.9611259696219194,
+            "colorBonus": 0.045000000000000005,
+            "grapeBonus": 0.0304,
+            "appliedBonus": 0.09060000000000001
+          },
+          "score": 0.8475458144824123,
+          "motivation": "En elegant Syrah med aromaer av bjørnebær, røde bær, krydder og hint av furunål, med balansert struktur og fine tanniner. Passer utmerket til biff, lammeskank og rype.",
+          "breakdown": [
+            {
+              "axis": "body",
+              "wineValue": 0.68,
+              "min": 0.55,
+              "max": null,
+              "target": 0.775,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.30000000000000004,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "acidity",
+              "wineValue": 0.58,
+              "min": 0.44,
+              "max": null,
+              "target": 0.62,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.18000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "tannin",
+              "wineValue": 0.48,
+              "min": 0.08,
+              "max": null,
+              "target": 0.54,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.16000000000000003,
+              "penalty": 0.008060772405875143,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0.050379827536719636,
+              "weightedPenalty": 0.008060772405875143
+            },
+            {
+              "axis": "sweetness",
+              "wineValue": 0.09,
+              "min": 0.21,
+              "max": null,
+              "target": 0.32999999999999996,
+              "withinRange": false,
+              "withinPolicy": false,
+              "weight": 0.08000000000000002,
+              "penalty": 0.024721565368314644,
+              "outsidePenaltyRaw": 0.30901956710393297,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0.024721565368314644
+            },
+            {
+              "axis": "oak",
+              "wineValue": 0.1,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "fruit_ripeness",
+              "wineValue": 0.6,
+              "min": 0.6,
+              "max": null,
+              "target": 0.72,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.12000000000000001,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "alcohol_heat",
+              "wineValue": 0.5,
+              "min": null,
+              "max": 0.43,
+              "target": 0.35,
+              "withinRange": false,
+              "withinPolicy": false,
+              "weight": 0.08000000000000002,
+              "penalty": 0.006091692603890813,
+              "outsidePenaltyRaw": 0.07614615754863516,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0.006091692603890813
+            }
+          ],
+          "isBeer": false
+        },
+        {
+          "wine": {
+            "code": "1471601",
+            "name": "Giordano Primitivo di Manduria 2022",
+            "producer": "Giordano",
+            "vintage": 2022,
+            "price": 169.9,
+            "grapes": [
+              "Primitivo"
+            ],
+            "region": "Puglia",
+            "country": "Italia",
+            "analyzedProfile": {
+              "body": 0.68,
+              "acidity": 0.58,
+              "tannin": 0.57,
+              "sweetness": 0.14,
+              "oak": 0.25,
+              "fruit_ripeness": 0.8,
+              "alcohol_heat": 0.55
+            },
+            "url": "https://www.vinmonopolet.no/p/1471601",
+            "imageUrl": "https://bilder.vinmonopolet.no/cache/300x300-0/1471601-1.jpg",
+            "wineType": "Rødvin",
+            "recommendedPairings": [
+              "grillet entrecôte",
+              "grillet lam med rosmarin",
+              "lammeskank i rødvinssaus",
+              "viltgryte med elg",
+              "hjortestek med tyttebærsaus"
+            ],
+            "baseScore": 0.9751336305591903,
+            "colorBonus": 0.045000000000000005,
+            "grapeBonus": 0.0304,
+            "appliedBonus": 0.07540000000000001
+          },
+          "score": 0.8441122496697199,
+          "motivation": "En fyldig Primitivo med aromaer av modne mørke bær, tørket frukt og krydder. Passer godt til grillet storfekjøtt, lammeskank og viltgryte.",
+          "breakdown": [
+            {
+              "axis": "body",
+              "wineValue": 0.68,
+              "min": 0.55,
+              "max": null,
+              "target": 0.775,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.30000000000000004,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "acidity",
+              "wineValue": 0.58,
+              "min": 0.44,
+              "max": null,
+              "target": 0.62,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.18000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "tannin",
+              "wineValue": 0.57,
+              "min": 0.08,
+              "max": null,
+              "target": 0.54,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.16000000000000003,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "sweetness",
+              "wineValue": 0.14,
+              "min": 0.21,
+              "max": null,
+              "target": 0.32999999999999996,
+              "withinRange": false,
+              "withinPolicy": false,
+              "weight": 0.08000000000000002,
+              "penalty": 0.010436210664253098,
+              "outsidePenaltyRaw": 0.1304526333031637,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0.010436210664253098
+            },
+            {
+              "axis": "oak",
+              "wineValue": 0.25,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "fruit_ripeness",
+              "wineValue": 0.8,
+              "min": 0.6,
+              "max": null,
+              "target": 0.72,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.12000000000000001,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "alcohol_heat",
+              "wineValue": 0.55,
+              "min": null,
+              "max": 0.43,
+              "target": 0.35,
+              "withinRange": false,
+              "withinPolicy": false,
+              "weight": 0.08000000000000002,
+              "penalty": 0.014430158776556616,
+              "outsidePenaltyRaw": 0.18037698470695768,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0.014430158776556616
+            }
+          ],
+          "isBeer": false
+        }
+      ],
+      "meta": {
+        "vmCandidatesCount": 86,
+        "rankedCount": 3,
+        "elapsedMs": 6816,
+        "rankingStats": {
+          "totalCandidates": 86,
+          "scoredCandidates": 86,
+          "skippedMissingCategory": 0,
+          "skippedMissingRegion": 0,
+          "skippedNoSubregionProfile": 0,
+          "skippedMissingStyleProfile": 0,
+          "perWineProfile": 86
+        },
+        "drinkMeta": {
+          "primary": "rødvin",
+          "secondary": null,
+          "slotDistribution": {
+            "rødvin": 3
+          },
+          "excluded": [
+
+          ],
+          "primaryDrinkType": "wine",
+          "fallbackUsed": {
+          },
+          "categoryWarnings": [
+
+          ]
+        },
+        "dishAnalysis": {
+          "isDessert": false,
+          "sauceSweetness": 0.6,
+          "sauceConcentration": 0.6,
+          "cuisineSignals": {
+            "spicy": 0.1,
+            "fatty": 0.7,
+            "salty": 0.6,
+            "sweet": 0.5,
+            "acidic": 0.2,
+            "umami": 0.7,
+            "smoky": 0.2,
+            "herbal": 0.2,
+            "bitter": 0.1
+          },
+          "sauceStyle": "soy",
+          "proteinType": "duck",
+          "preparationType": "roasted",
+          "pairingIntent": "contrast"
+        },
+        "requiredProfile": {
+          "body": {
+            "min": 0.55,
+            "max": null
+          },
+          "acidity": {
+            "min": 0.44,
+            "max": null
+          },
+          "tannin": {
+            "min": 0.08,
+            "max": null
+          },
+          "sweetness": {
+            "min": 0.21,
+            "max": null
+          },
+          "oak": {
+            "min": null,
+            "max": null
+          },
+          "fruit_ripeness": {
+            "min": 0.6,
+            "max": null
+          },
+          "alcohol_heat": {
+            "min": null,
+            "max": 0.43
+          }
+        },
+        "firestoreFallback": true
+      }
+    }
+  },
+  {
+    "dish": "crispy duck med pannekaker, agurk og vårløk",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "Rødvin passer godt til crispy duck fordi fruktigheten møter det rike, sprø kjøttet, mens friskhet og krydder spiller fint mot agurk, vårløk og pannekaker. Dom. Dupasquier Bourgogne Pinot Noir 2025 er det lette og elegante valget, med en saftig stil som lar anden stå i sentrum. Cave de Tain Syrah Première Note 2021 byr på mer pepper og mørk frukt, mens Dorrance Syrah Cuvée Ameena 2022 har en fyldigere og mer konsentrert karakter. Velg Pinot Noir for finesse, eller en av Syrah-vinene for mer kraft og krydderpreg.",
+    "meta": {
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9281999999999999,
+        "wineType": null,
+        "name": "Dom. Dupasquier Bourgogne Pinot Noir 2025",
+        "producer": "Dom. Dupasquier",
+        "grape": null,
+        "region": "Burgund",
+        "country": "Frankrike",
+        "price": 229.9,
+        "code": "1013801",
+        "description": null
+      },
+      {
+        "score": 0.9281999999999999,
+        "wineType": null,
+        "name": "Cave de Tain Syrah Première Note 2021",
+        "producer": "Cave de Tain l'Hermitage",
+        "grape": null,
+        "region": "Rhône",
+        "country": "Frankrike",
+        "price": 209.9,
+        "code": "10379101",
+        "description": null
+      },
+      {
+        "score": 0.9281999999999999,
+        "wineType": null,
+        "name": "Dorrance Syrah Cuvée Ameena 2022",
+        "producer": "Dorrance Wines",
+        "grape": null,
+        "region": "Cape South Coast",
+        "country": "Sør-Afrika",
+        "price": 319.9,
+        "code": "14420401",
+        "description": null
+      }
+    ],
+    "raw": {
+      "success": true,
+      "introText": "Rødvin passer godt til crispy duck fordi fruktigheten møter det rike, sprø kjøttet, mens friskhet og krydder spiller fint mot agurk, vårløk og pannekaker. Dom. Dupasquier Bourgogne Pinot Noir 2025 er det lette og elegante valget, med en saftig stil som lar anden stå i sentrum. Cave de Tain Syrah Première Note 2021 byr på mer pepper og mørk frukt, mens Dorrance Syrah Cuvée Ameena 2022 har en fyldigere og mer konsentrert karakter. Velg Pinot Noir for finesse, eller en av Syrah-vinene for mer kraft og krydderpreg.",
+      "recommendations": [
+        {
+          "wine": {
+            "code": "1013801",
+            "name": "Dom. Dupasquier Bourgogne Pinot Noir 2025",
+            "producer": "Dom. Dupasquier",
+            "vintage": 2023,
+            "price": 229.9,
+            "grapes": [
+              "Pinot Noir"
+            ],
+            "region": "Burgund",
+            "country": "Frankrike",
+            "analyzedProfile": {
+              "body": 0.6,
+              "acidity": 0.67,
+              "tannin": 0.56,
+              "sweetness": 0.09,
+              "oak": 0.15,
+              "fruit_ripeness": 0.5,
+              "alcohol_heat": 0.5
+            },
+            "url": "https://www.vinmonopolet.no/p/1013801",
+            "imageUrl": "https://bilder.vinmonopolet.no/cache/300x300-0/1013801-1.jpg",
+            "wineType": "Rødvin",
+            "recommendedPairings": [
+              "grillet laks med sitron og urter",
+              "pannestekt torsk med smørsaus",
+              "svinefilet med eple- og løksaus"
+            ],
+            "baseScore": 1,
+            "colorBonus": 0.045000000000000005,
+            "grapeBonus": 0.0288,
+            "appliedBonus": 0.0882
+          },
+          "score": 0.9281999999999999,
+          "motivation": "En ungdommelig Pinot Noir med aromaer av røde bær, jordbær og svale urter. Passer godt til grillet fisk, kyllingretter og svinekjøtt.",
+          "breakdown": [
+            {
+              "axis": "body",
+              "wineValue": 0.6,
+              "min": 0.5,
+              "max": null,
+              "target": 0.75,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.30000000000000004,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "acidity",
+              "wineValue": 0.67,
+              "min": 0.5,
+              "max": null,
+              "target": 0.6799999999999999,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.18000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "tannin",
+              "wineValue": 0.56,
+              "min": 0.08,
+              "max": null,
+              "target": 0.54,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.16000000000000003,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "sweetness",
+              "wineValue": 0.09,
+              "min": 0,
+              "max": 0.4,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "oak",
+              "wineValue": 0.15,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "fruit_ripeness",
+              "wineValue": 0.5,
+              "min": 0.35,
+              "max": null,
+              "target": 0.47,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.12000000000000001,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "alcohol_heat",
+              "wineValue": 0.5,
+              "min": null,
+              "max": 0.85,
+              "target": 0.77,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            }
+          ],
+          "isBeer": false
+        },
+        {
+          "wine": {
+            "code": "10379101",
+            "name": "Cave de Tain Syrah Première Note 2021",
+            "producer": "Cave de Tain l'Hermitage",
+            "vintage": 2021,
+            "price": 209.9,
+            "grapes": [
+              "Syrah"
+            ],
+            "region": "Rhône",
+            "country": "Frankrike",
+            "analyzedProfile": {
+              "body": 0.68,
+              "acidity": 0.58,
+              "tannin": 0.65,
+              "sweetness": 0.09,
+              "oak": 0.02,
+              "fruit_ripeness": 0.6,
+              "alcohol_heat": 0.5
+            },
+            "url": "https://www.vinmonopolet.no/p/10379101",
+            "imageUrl": "https://bilder.vinmonopolet.no/cache/300x300-0/10379101-1.jpg",
+            "wineType": "Rødvin",
+            "recommendedPairings": [
+              "kylling med urter",
+              "grillet svinefilet",
+              "grillet lam",
+              "lammeskank",
+              "rype",
+              "andebryst"
+            ],
+            "baseScore": 1,
+            "colorBonus": 0.045000000000000005,
+            "grapeBonus": 0.0288,
+            "appliedBonus": 0.0882
+          },
+          "score": 0.9281999999999999,
+          "motivation": "En ungdommelig og fruktig Syrah med preg av modne bær, pepper og et hint av urter. Passer utmerket til grillet lam, lammeskank, kylling med urter og rype.",
+          "breakdown": [
+            {
+              "axis": "body",
+              "wineValue": 0.68,
+              "min": 0.5,
+              "max": null,
+              "target": 0.75,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.30000000000000004,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "acidity",
+              "wineValue": 0.58,
+              "min": 0.5,
+              "max": null,
+              "target": 0.6799999999999999,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.18000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "tannin",
+              "wineValue": 0.65,
+              "min": 0.08,
+              "max": null,
+              "target": 0.54,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.16000000000000003,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "sweetness",
+              "wineValue": 0.09,
+              "min": 0,
+              "max": 0.4,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "oak",
+              "wineValue": 0.02,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "fruit_ripeness",
+              "wineValue": 0.6,
+              "min": 0.35,
+              "max": null,
+              "target": 0.47,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.12000000000000001,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "alcohol_heat",
+              "wineValue": 0.5,
+              "min": null,
+              "max": 0.85,
+              "target": 0.77,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            }
+          ],
+          "isBeer": false
+        },
+        {
+          "wine": {
+            "code": "14420401",
+            "name": "Dorrance Syrah Cuvée Ameena 2022",
+            "producer": "Dorrance Wines",
+            "vintage": 2021,
+            "price": 319.9,
+            "grapes": [
+              "Syrah"
+            ],
+            "region": "Cape South Coast",
+            "country": "Sør-Afrika",
+            "analyzedProfile": {
+              "body": 0.7,
+              "acidity": 0.58,
+              "tannin": 0.65,
+              "sweetness": 0.09,
+              "oak": 0.13,
+              "fruit_ripeness": 0.58,
+              "alcohol_heat": 0.55
+            },
+            "url": "https://www.vinmonopolet.no/p/14420401",
+            "imageUrl": "https://bilder.vinmonopolet.no/cache/300x300-0/14420401-1.jpg",
+            "wineType": "Rødvin",
+            "recommendedPairings": [
+              "biff med peppersaus",
+              "oksegryte",
+              "rype",
+              "grillet svinekam med urtekrydder"
+            ],
+            "baseScore": 1,
+            "colorBonus": 0.045000000000000005,
+            "grapeBonus": 0.0288,
+            "appliedBonus": 0.0882
+          },
+          "score": 0.9281999999999999,
+          "motivation": "En elegant Syrah med saftig rødbærfrukt, urter og et kjølig krydret uttrykk. Passer utmerket til biff, oksegryte, rype og svinekam.",
+          "breakdown": [
+            {
+              "axis": "body",
+              "wineValue": 0.7,
+              "min": 0.5,
+              "max": null,
+              "target": 0.75,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.30000000000000004,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "acidity",
+              "wineValue": 0.58,
+              "min": 0.5,
+              "max": null,
+              "target": 0.6799999999999999,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.18000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "tannin",
+              "wineValue": 0.65,
+              "min": 0.08,
+              "max": null,
+              "target": 0.54,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.16000000000000003,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "sweetness",
+              "wineValue": 0.09,
+              "min": 0,
+              "max": 0.4,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "oak",
+              "wineValue": 0.13,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "fruit_ripeness",
+              "wineValue": 0.58,
+              "min": 0.35,
+              "max": null,
+              "target": 0.47,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.12000000000000001,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "alcohol_heat",
+              "wineValue": 0.55,
+              "min": null,
+              "max": 0.85,
+              "target": 0.77,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            }
+          ],
+          "isBeer": false
+        }
+      ],
+      "meta": {
+        "vmCandidatesCount": 81,
+        "rankedCount": 3,
+        "elapsedMs": 9013,
+        "rankingStats": {
+          "totalCandidates": 81,
+          "scoredCandidates": 81,
+          "skippedMissingCategory": 0,
+          "skippedMissingRegion": 0,
+          "skippedNoSubregionProfile": 0,
+          "skippedMissingStyleProfile": 0,
+          "perWineProfile": 81
+        },
+        "drinkMeta": {
+          "primary": "rødvin",
+          "secondary": null,
+          "slotDistribution": {
+            "rødvin": 3
+          },
+          "excluded": [
+
+          ],
+          "primaryDrinkType": "wine",
+          "fallbackUsed": {
+          },
+          "categoryWarnings": [
+
+          ]
+        },
+        "dishAnalysis": {
+          "isDessert": false,
+          "sauceSweetness": 0.1,
+          "sauceConcentration": 0.1,
+          "cuisineSignals": {
+            "spicy": 0.1,
+            "fatty": 0.7,
+            "salty": 0.5,
+            "sweet": 0.2,
+            "acidic": 0.1,
+            "umami": 0.6,
+            "smoky": 0.2,
+            "herbal": 0.2,
+            "bitter": 0.1
+          },
+          "sauceStyle": "none",
+          "proteinType": "duck",
+          "preparationType": "fried",
+          "pairingIntent": "contrast"
+        },
+        "requiredProfile": {
+          "body": {
+            "min": 0.5,
+            "max": null
+          },
+          "acidity": {
+            "min": 0.5,
+            "max": null
+          },
+          "tannin": {
+            "min": 0.08,
+            "max": null
+          },
+          "sweetness": {
+            "min": 0,
+            "max": 0.4
+          },
+          "oak": {
+            "min": null,
+            "max": null
+          },
+          "fruit_ripeness": {
+            "min": 0.35,
+            "max": null
+          },
+          "alcohol_heat": {
+            "min": null,
+            "max": 0.85
+          }
+        },
+        "firestoreFallback": true
+      }
+    }
+  },
+  {
+    "dish": "andebryst med plommesaus",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "Rødvin passer godt til andebrystets fyldige smak, mens friskhet eller kryddertoner kan spille fint mot den sødmefulle plommesausen. Dancing Water Artist Series Pinot Noir byr på en lettere og saftigere stil, mens Porcupine Ridge Cabernet Sauvignon er mørkere og mer strukturert. Melville Syrah har gjerne et krydret, fruktig uttrykk som bygger bro mellom andens rikdom og sausens sødme. Velg Pinot Noir for eleganse, Cabernet for mer kraft eller Syrah for en varm og krydret mellomvei.",
+    "meta": {
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9329999999999999,
+        "wineType": null,
+        "name": "Dancing Water Artist Series Pinot Noir 2024",
+        "producer": "Dancing Water Vineyard and Winery",
+        "grape": null,
+        "region": "Canterbury",
+        "country": "New Zealand",
+        "price": 245,
+        "code": "19396201",
+        "description": null
+      },
+      {
+        "score": 0.9329999999999999,
+        "wineType": null,
+        "name": "Porcupine Ridge Cabernet Sauvignon 2025",
+        "producer": "Boekenhoutskloof",
+        "grape": null,
+        "region": "Coastal Region",
+        "country": "Sør-Afrika",
+        "price": 146.4,
+        "code": "20838501",
+        "description": null
+      },
+      {
+        "score": 0.9329999999999999,
+        "wineType": null,
+        "name": "Melville Syrah 2020",
+        "producer": "Melville Estate",
+        "grape": null,
+        "region": "California",
+        "country": "USA",
+        "price": 250,
+        "code": "15901301",
+        "description": null
+      }
+    ],
+    "raw": {
+      "success": true,
+      "introText": "Rødvin passer godt til andebrystets fyldige smak, mens friskhet eller kryddertoner kan spille fint mot den sødmefulle plommesausen. Dancing Water Artist Series Pinot Noir byr på en lettere og saftigere stil, mens Porcupine Ridge Cabernet Sauvignon er mørkere og mer strukturert. Melville Syrah har gjerne et krydret, fruktig uttrykk som bygger bro mellom andens rikdom og sausens sødme. Velg Pinot Noir for eleganse, Cabernet for mer kraft eller Syrah for en varm og krydret mellomvei.",
+      "recommendations": [
+        {
+          "wine": {
+            "code": "19396201",
+            "name": "Dancing Water Artist Series Pinot Noir 2024",
+            "producer": "Dancing Water Vineyard and Winery",
+            "vintage": 2024,
+            "price": 245,
+            "grapes": [
+              "Pinot Noir"
+            ],
+            "region": "Canterbury",
+            "country": "New Zealand",
+            "analyzedProfile": {
+              "body": 0.68,
+              "acidity": 0.67,
+              "tannin": 0.56,
+              "sweetness": 0.09,
+              "oak": 0.35,
+              "fruit_ripeness": 0.55,
+              "alcohol_heat": 0.65
+            },
+            "url": "https://www.vinmonopolet.no/p/19396201",
+            "imageUrl": "https://bilder.vinmonopolet.no/cache/300x300-0/19396201-1.jpg",
+            "wineType": "Rødvin",
+            "recommendedPairings": [
+              "grillet kylling med urtesmør",
+              "kyllingfilet med kremet soppsaus",
+              "biff med urtesmør",
+              "elggryte med rotgrønnsaker",
+              "viltgryte med tyttebær"
+            ],
+            "baseScore": 1,
+            "colorBonus": 0.045000000000000005,
+            "grapeBonus": 0.032,
+            "appliedBonus": 0.09300000000000001
+          },
+          "score": 0.9329999999999999,
+          "motivation": "En saftig Pinot Noir med aromaer av røde bær, krydder og et hint av kamfer. Passer godt til grillet kylling, biff med urtesmør og viltgryte.",
+          "breakdown": [
+            {
+              "axis": "body",
+              "wineValue": 0.68,
+              "min": 0.52,
+              "max": null,
+              "target": 0.76,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.30000000000000004,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "acidity",
+              "wineValue": 0.67,
+              "min": 0.41,
+              "max": null,
+              "target": 0.59,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.18000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "tannin",
+              "wineValue": 0.56,
+              "min": 0.08,
+              "max": 0.72,
+              "target": 0.39999999999999997,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.16000000000000003,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "sweetness",
+              "wineValue": 0.09,
+              "min": null,
+              "max": 0.4,
+              "target": 0.28,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "oak",
+              "wineValue": 0.35,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "fruit_ripeness",
+              "wineValue": 0.55,
+              "min": 0.45,
+              "max": null,
+              "target": 0.5700000000000001,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.12000000000000001,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "alcohol_heat",
+              "wineValue": 0.65,
+              "min": null,
+              "max": 0.78,
+              "target": 0.7000000000000001,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            }
+          ],
+          "isBeer": false
+        },
+        {
+          "wine": {
+            "code": "20838501",
+            "name": "Porcupine Ridge Cabernet Sauvignon 2025",
+            "producer": "Boekenhoutskloof",
+            "vintage": 2025,
+            "price": 146.4,
+            "grapes": [
+              "Cabernet Sauvignon"
+            ],
+            "region": "Coastal Region",
+            "country": "Sør-Afrika",
+            "analyzedProfile": {
+              "body": 0.68,
+              "acidity": 0.67,
+              "tannin": 0.68,
+              "sweetness": 0.09,
+              "oak": 0.03,
+              "fruit_ripeness": 0.6,
+              "alcohol_heat": 0.6
+            },
+            "url": "https://www.vinmonopolet.no/p/20838501",
+            "imageUrl": "https://bilder.vinmonopolet.no/cache/300x300-0/20838501-1.jpg",
+            "wineType": "Rødvin",
+            "recommendedPairings": [
+              "biff med peppersaus",
+              "oksegryte",
+              "grillet lam",
+              "lammeskank",
+              "ibérico svinekoteletter",
+              "svinestek"
+            ],
+            "baseScore": 1,
+            "colorBonus": 0.045000000000000005,
+            "grapeBonus": 0.032,
+            "appliedBonus": 0.09300000000000001
+          },
+          "score": 0.9329999999999999,
+          "motivation": "En ungdommelig og fruktig Cabernet Sauvignon med mørke bær, urter og et hint av lakris og blyantstift. Passer godt til biff, lammeskank og svinestek.",
+          "breakdown": [
+            {
+              "axis": "body",
+              "wineValue": 0.68,
+              "min": 0.52,
+              "max": null,
+              "target": 0.76,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.30000000000000004,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "acidity",
+              "wineValue": 0.67,
+              "min": 0.41,
+              "max": null,
+              "target": 0.59,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.18000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "tannin",
+              "wineValue": 0.68,
+              "min": 0.08,
+              "max": 0.72,
+              "target": 0.39999999999999997,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.16000000000000003,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "sweetness",
+              "wineValue": 0.09,
+              "min": null,
+              "max": 0.4,
+              "target": 0.28,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "oak",
+              "wineValue": 0.03,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "fruit_ripeness",
+              "wineValue": 0.6,
+              "min": 0.45,
+              "max": null,
+              "target": 0.5700000000000001,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.12000000000000001,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "alcohol_heat",
+              "wineValue": 0.6,
+              "min": null,
+              "max": 0.78,
+              "target": 0.7000000000000001,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            }
+          ],
+          "isBeer": false
+        },
+        {
+          "wine": {
+            "code": "15901301",
+            "name": "Melville Syrah 2020",
+            "producer": "Melville Estate",
+            "vintage": 2020,
+            "price": 250,
+            "grapes": [
+              "Syrah"
+            ],
+            "region": "California",
+            "country": "USA",
+            "analyzedProfile": {
+              "body": 0.7,
+              "acidity": 0.67,
+              "tannin": 0.65,
+              "sweetness": 0.14,
+              "oak": 0.1,
+              "fruit_ripeness": 0.62,
+              "alcohol_heat": 0.65
+            },
+            "url": "https://www.vinmonopolet.no/p/15901301",
+            "imageUrl": "https://bilder.vinmonopolet.no/cache/300x300-0/15901301-1.jpg",
+            "wineType": "Rødvin",
+            "recommendedPairings": [
+              "grillet lam",
+              "lammeskank",
+              "rype",
+              "hjortestek",
+              "elgstek"
+            ],
+            "baseScore": 1,
+            "colorBonus": 0.045000000000000005,
+            "grapeBonus": 0.032,
+            "appliedBonus": 0.09300000000000001
+          },
+          "score": 0.9329999999999999,
+          "motivation": "En kompleks og fyldig Syrah med mørke bær, krydder og utviklede aromaer. Passer utmerket til grillet lam, lammeskank, rype og hjortestek.",
+          "breakdown": [
+            {
+              "axis": "body",
+              "wineValue": 0.7,
+              "min": 0.52,
+              "max": null,
+              "target": 0.76,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.30000000000000004,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "acidity",
+              "wineValue": 0.67,
+              "min": 0.41,
+              "max": null,
+              "target": 0.59,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.18000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "tannin",
+              "wineValue": 0.65,
+              "min": 0.08,
+              "max": 0.72,
+              "target": 0.39999999999999997,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.16000000000000003,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "sweetness",
+              "wineValue": 0.14,
+              "min": null,
+              "max": 0.4,
+              "target": 0.28,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "oak",
+              "wineValue": 0.1,
+              "min": null,
+              "max": null,
+              "target": null,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "fruit_ripeness",
+              "wineValue": 0.62,
+              "min": 0.45,
+              "max": null,
+              "target": 0.5700000000000001,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.12000000000000001,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            },
+            {
+              "axis": "alcohol_heat",
+              "wineValue": 0.65,
+              "min": null,
+              "max": 0.78,
+              "target": 0.7000000000000001,
+              "withinRange": true,
+              "withinPolicy": true,
+              "weight": 0.08000000000000002,
+              "penalty": 0,
+              "outsidePenaltyRaw": 0,
+              "fitPenaltyRaw": 0,
+              "weightedPenalty": 0
+            }
+          ],
+          "isBeer": false
+        }
+      ],
+      "meta": {
+        "vmCandidatesCount": 82,
+        "rankedCount": 3,
+        "elapsedMs": 11792,
+        "rankingStats": {
+          "totalCandidates": 82,
+          "scoredCandidates": 82,
+          "skippedMissingCategory": 0,
+          "skippedMissingRegion": 0,
+          "skippedNoSubregionProfile": 0,
+          "skippedMissingStyleProfile": 0,
+          "perWineProfile": 82
+        },
+        "drinkMeta": {
+          "primary": "rødvin",
+          "secondary": null,
+          "slotDistribution": {
+            "rødvin": 3
+          },
+          "excluded": [
+
+          ],
+          "primaryDrinkType": "wine",
+          "fallbackUsed": {
+          },
+          "categoryWarnings": [
+
+          ]
+        },
+        "dishAnalysis": {
+          "isDessert": false,
+          "sauceSweetness": 0.5,
+          "sauceConcentration": 0.6,
+          "cuisineSignals": {
+            "spicy": 0.1,
+            "fatty": 0.7,
+            "salty": 0.4,
+            "sweet": 0.4,
+            "acidic": 0.3,
+            "umami": 0.6,
+            "smoky": 0.1,
+            "herbal": 0.2,
+            "bitter": 0.05
+          },
+          "sauceStyle": "citrus",
+          "proteinType": "duck",
+          "preparationType": "seared",
+          "pairingIntent": "balanced"
+        },
+        "requiredProfile": {
+          "body": {
+            "min": 0.52,
+            "max": null
+          },
+          "acidity": {
+            "min": 0.41,
+            "max": null
+          },
+          "tannin": {
+            "min": 0.08,
+            "max": 0.72
+          },
+          "sweetness": {
+            "min": null,
+            "max": 0.4
+          },
+          "oak": {
+            "min": null,
+            "max": null
+          },
+          "fruit_ripeness": {
+            "min": 0.45,
+            "max": null
+          },
+          "alcohol_heat": {
+            "min": null,
+            "max": 0.78
+          }
+        },
+        "firestoreFallback": true
+      }
+    }
+  }
+]

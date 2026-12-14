@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Vin til ostebord"
-description: "Ostebord er kveldens høydepunkt, men kombinasjonen ost og vin er mer krevende enn mange tror – nøkkelen er å matche ostens intensitet og fettinnhold med vinens syre og struktur."
+title: "Vin til ostebord – vin til ost og kjeks"
+description: "Vin til ost og kjeks: ostebordet er kveldens høydepunkt, men kombinasjonen ost og vin er mer krevende enn mange tror – nøkkelen er å matche ostens intensitet og fettinnhold med vinens syre og struktur."
 lead: "Ostebord er kveldens høydepunkt, men kombinasjonen ost og vin er mer krevende enn mange tror – nøkkelen er å matche ostens intensitet og fettinnhold med vinens syre og struktur."
 date: 2026-05-06
 category: Dessert og ost
@@ -17,7 +17,7 @@ pillar: julemat
 
 Et ostebord med et utvalg modne oster er en av bordets store gleder – men kombinasjonen ost og vin er faktisk mer krevende enn de fleste tror. Den folkelige troen på at rødvin og ost alltid passer, stemmer langt fra alltid: tanninene i mange rødviner krasjer med ostens fett og gjør vinen bitter og metallisk. Friskhet og syre er nøkkelordene for suksess.
 
-## Hva å se etter i vinen
+## Hva å se etter i vin til ost
 
 Ostens fettinnhold er det viktigste elementet å navigere rundt. Fett demper tanniner og gjør tannintunge rødviner smake bittere og tørrere enn de er. Syre i vinen skjærer gjennom fettinnholdet og holder smaken levende. Intensiteten i osten bør speiles av tilsvarende intensitet i vinen.
 
@@ -33,7 +33,7 @@ Savino har funnet 3 viner som passer svært godt til ostebord.
 
 {% include wine-list-live.html %}
 
-## Slik varierer ostebordet og hva det betyr for vinen
+## Ost og kjeks: slik varierer ostebordet og hva det betyr for vinen
 
 Milde, kremete oster som brie og camembert er de mest forgiving for vinvalget og tåler et bredt spekter av stiler. En frisk hvitvin med god syre er ofte det beste valget, men en lett rødvin med lav tannin kan også fungere godt.
 

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Vin til kalkun med kastanjefyll"
-description: "Ovnsstekt kalkun med kastanjefyll, tyttebærsaus og ovnsbakte rotgrønnsaker er en klassisk høstfest-rett som krever en vin med fruktighet, syre og nok kropp til å binde alt sammen."
+title: "Vin til kalkun – med kastanjefyll og tyttebær"
+description: "Hvilken vin passer til kalkun? Ovnsstekt kalkun med kastanjefyll, tyttebærsaus og ovnsbakte rotgrønnsaker er en klassisk høstfest-rett som krever en vin med fruktighet, syre og nok kropp til å binde alt sammen."
 lead: "Ovnsstekt kalkun med kastanjefyll, tyttebærsaus og ovnsbakte rotgrønnsaker er en klassisk høstfest-rett som krever en vin med fruktighet, syre og nok kropp til å binde alt sammen."
 date: 2026-09-25
 category: Kjøtt
