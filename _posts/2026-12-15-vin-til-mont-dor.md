@@ -7,6 +7,10 @@ date: 2026-12-15
 category: Dessert og ost
 permalink: /blogg/vin-til-mont-dor/
 dish: "ovnsbakt Mont d'Or med kokte poteter og spekeskinke"
+hero:
+  src: /assets/img/mont_dor.jpg
+  alt: "ovnsbakt Mont d'Or i treeske med kokte poteter og spekeskinke"
+  caption: "Ovnsbakt Mont d'Or – vinterens smeltede ost rett fra esken"
 ---
 **Kort svar:** frisk syre, lite eik og moderat kropp er det du bør se etter i vin til ovnsbakt Mont d'Or. En tørr hvitvin fra Jura eller Savoie er det klassiske valget, og en tørr Riesling fra Alsace, Mosel eller Østerrike gjør den samme jobben.
 

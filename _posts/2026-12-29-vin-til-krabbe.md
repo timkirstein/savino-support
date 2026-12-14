@@ -7,6 +7,10 @@ date: 2026-12-29
 category: Sjømat
 permalink: /blogg/vin-til-krabbe/
 dish: "kokt krabbe med loff, majones og sitron"
+hero:
+  src: /assets/img/krabbe.jpg
+  alt: "kokt krabbe servert på et fat"
+  caption: "Krabbe – søtt, saltaktig skalldyr fra kysten"
 ---
 **Kort svar:** høy syre, mineralsk preg og ren frukt er det du bør se etter i vin til krabbe. Chablis er det klassiske valget.
 

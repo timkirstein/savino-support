@@ -7,6 +7,10 @@ date: 2026-12-31
 category: Forrett
 permalink: /blogg/vin-til-loksuppe/
 dish: "fransk løksuppe gratinert med ost og krutonger"
+hero:
+  src: /assets/img/loksuppe.jpg
+  alt: "fransk løksuppe med gratinert ost og brød"
+  caption: "Fransk løksuppe – karamellisert løk under et lokk av ost"
 ---
 **Kort svar:** frisk syre, lett til middels kropp og saftig frukt er det du bør se etter i vin til løksuppe. Lett Pinot Noir eller Gamay er gode valg.
 

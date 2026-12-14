@@ -7,6 +7,10 @@ date: 2026-12-21
 category: Pasta
 permalink: /blogg/vin-til-pasta-carbonara/
 dish: "pasta carbonara med guanciale, eggeplomme og pecorino"
+hero:
+  src: /assets/img/pasta_carbonara.jpg
+  alt: "pasta carbonara med eggeplomme på toppen"
+  caption: "Pasta carbonara – egg, ost, pepper og sprø guanciale"
 ---
 **Kort svar:** frisk syre, middels kropp og litt fylde er det du bør se etter i vin til pasta carbonara. Italienske hvitviner som Verdicchio og Vermentino er trygge valg.
 

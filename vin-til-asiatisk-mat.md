@@ -33,6 +33,10 @@ faq:
     a: "Chili forsterker alkohol og tanniner, så velg en vin med litt restsødme, lav alkohol og mye frukt. En halvtørr Riesling, en Gewürztraminer eller en fruktig rosé fungerer mye bedre enn tørre, tanninrike rødviner."
   - q: "Kan man drikke rødvin til asiatisk mat?"
     a: "Ja, til fetere retter med kjøtt og søtlige sauser, som crispy duck. Velg en fruktig rødvin med myke tanniner, som Pinot Noir, Gamay eller Grenache. Til sterk og syrlig mat er hvitvin nesten alltid bedre."
+hero:
+  src: /assets/img/asiatisk_mat.jpg
+  alt: "asiatiske retter på et bord"
+  caption: "Asiatisk mat – søtt, surt, salt og sterkt"
 ---
 Asiatisk mat er blant de vanskeligste matkategoriene å velge vin til – og blant de morsomste. Her møtes søtt, surt, salt, umami og styrke, ofte i samme bit. Japansk sushi, thailandsk karri, kinesisk and og indisk butter chicken har helt ulike smaksprofiler, og passer derfor til ulike viner.
 

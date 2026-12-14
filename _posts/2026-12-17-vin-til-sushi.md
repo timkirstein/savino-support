@@ -7,6 +7,10 @@ date: 2026-12-17
 category: Sjømat
 permalink: /blogg/vin-til-sushi/
 dish: "sushi med laks, tunfisk og reker, soyasaus, wasabi og syltet ingefær"
+hero:
+  src: /assets/img/sushi.jpg
+  alt: "sushi og maki på et fat med soyasaus"
+  caption: "Sushi – syrlig ris, rå fisk og salt soya"
 ---
 **Kort svar:** høy syre, ren frukt og ingen eik er det du bør se etter i vin til sushi. Tørr Riesling og tørr musserende vin er de tryggeste valgene.
 

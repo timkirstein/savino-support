@@ -7,6 +7,10 @@ date: 2026-12-30
 category: Kjøtt
 permalink: /blogg/vin-til-biff-stroganoff/
 dish: "biff stroganoff med oksekjøtt, sopp, paprika, rømme og ris"
+hero:
+  src: /assets/img/biff_stroganoff.jpg
+  alt: "biff stroganoff med ris"
+  caption: "Biff stroganoff – oksekjøtt i paprikakremet saus"
 ---
 **Kort svar:** moden frukt, middels kropp og myke tanniner er det du bør se etter i vin til biff stroganoff. Merlot og Syrah er trygge valg.
 

@@ -3,10 +3,14 @@ layout: post
 title: "Vin til crispy duck"
 description: "Crispy duck med kinesiske pannekaker, agurk, vårløk og hoisinsaus er fet, sprø og søtlig. Velg en fruktig rødvin med frisk syre og myke tanniner, som Pinot Noir."
 lead: "Crispy duck med kinesiske pannekaker, agurk, vårløk og hoisinsaus er fet, sprø og søtlig. Velg en fruktig rødvin med frisk syre og myke tanniner, som Pinot Noir."
-date: 2026-12-25
+date: 2026-12-19
 category: Kjøtt
 permalink: /blogg/vin-til-crispy-duck/
 dish: "crispy duck med pannekaker, agurk, vårløk og hoisinsaus"
+hero:
+  src: /assets/img/peking_duck.jpg
+  alt: "sprøstekt and med agurk, vårløk og pannekaker"
+  caption: "Crispy duck – sprø and, søt hoisin og friske grønnsaker"
 ---
 **Kort svar:** saftig rød frukt, frisk syre og myke tanniner er det du bør se etter i vin til crispy duck. Pinot Noir er det klassiske valget.
 

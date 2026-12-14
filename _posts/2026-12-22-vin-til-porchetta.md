@@ -7,6 +7,10 @@ date: 2026-12-22
 category: Kjøtt
 permalink: /blogg/vin-til-porchetta/
 dish: "porchetta med sprø svor, fennikel, hvitløk og rosmarin"
+hero:
+  src: /assets/img/porchetta.jpg
+  alt: "skivet porchetta med rosmarin på et skjærebrett"
+  caption: "Porchetta – italiensk svinestek med urter og sprø svor"
 ---
 **Kort svar:** god syre, middels kropp og moderate tanniner er det du bør se etter i vin til porchetta. Sangiovese og Pinot Noir er trygge valg.
 

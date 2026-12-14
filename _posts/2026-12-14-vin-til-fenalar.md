@@ -3,10 +3,14 @@ layout: post
 title: "Vin til fenalår"
 description: "Fenalår er saltet og tørket lammelår med intens, salt smak, og serveres med flatbrød, rømme og potetsalat. Velg en frisk hvitvin med høy syre, som Riesling."
 lead: "Fenalår er saltet og tørket lammelår med intens, salt smak, og serveres med flatbrød, rømme og potetsalat. Velg en frisk hvitvin med høy syre, som Riesling."
-date: 2027-01-02
+date: 2026-12-14
 category: Kjøtt
 permalink: /blogg/vin-til-fenalar/
 dish: "fenalår med flatbrød, rømme og potetsalat"
+hero:
+  src: /assets/img/fenalar.jpg
+  alt: "tynne skiver fenalår på et skjærebrett"
+  caption: "Fenalår – speket lammelår fra Vestlandet"
 ---
 **Kort svar:** høy syre, frisk frukt og lite tannin er det du bør se etter i vin til fenalår. Tørr Riesling og Grüner Veltliner er trygge valg.
 

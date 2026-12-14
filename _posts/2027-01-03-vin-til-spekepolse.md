@@ -7,6 +7,10 @@ date: 2027-01-03
 category: Forrett
 permalink: /blogg/vin-til-spekepolse/
 dish: "spekepølse med flatbrød, rømme og sylteagurk"
+hero:
+  src: /assets/img/spekepolse.jpg
+  alt: "skivet spekepølse og brød"
+  caption: "Spekepølse – salt, fett og krydder i hver skive"
 ---
 **Kort svar:** høy syre, saftig frukt og lite tannin er det du bør se etter i vin til spekepølse. Riesling og Grüner Veltliner er gode hvite valg, og Gamay og Pinot Noir gode røde.
 

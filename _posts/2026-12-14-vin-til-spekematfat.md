@@ -3,10 +3,14 @@ layout: post
 title: "Vin til spekematfat"
 description: "Spekematfat med spekeskinke, fenalår, morr, flatbrød og rømme er salt, fett og røkt. Velg en frisk hvitvin med høy syre, som Riesling, eller en lett, fruktig rødvin."
 lead: "Spekematfat med spekeskinke, fenalår, morr, flatbrød og rømme er salt, fett og røkt. Velg en frisk hvitvin med høy syre, som Riesling, eller en lett, fruktig rødvin."
-date: 2027-01-01
+date: 2026-12-14
 category: Forrett
 permalink: /blogg/vin-til-spekematfat/
 dish: "spekematfat med spekeskinke, fenalår, morr, flatbrød, rømme og eggerøre"
+hero:
+  src: /assets/img/spekematfat.jpg
+  alt: "spekematfat med spekeskinke, fenalår, pølse, flatbrød, rømme og eggerøre"
+  caption: "Spekematfat – salt, fett og rømme på ett brett"
 ---
 **Kort svar:** høy syre, saftig frukt og lite tannin er det du bør se etter i vin til spekemat. Tørr Riesling er det tryggeste valget, og en lett Gamay eller Pinot Noir er gode røde.
 

@@ -7,6 +7,10 @@ date: 2026-12-23
 category: Dessert og ost
 permalink: /blogg/vin-til-raclette/
 dish: "raclette med smeltet ost, kokte poteter, spekeskinke og sylteagurk"
+hero:
+  src: /assets/img/raclette.jpg
+  alt: "smeltet raclette over kokte poteter med spekeskinke og sylteagurk"
+  caption: "Raclette – smeltet ost, poteter og sylteagurk"
 ---
 **Kort svar:** høy syre, lite eik og frisk frukt er det du bør se etter i vin til raclette. Tørr Riesling og hvitviner fra Alpene er klassikerne.
 

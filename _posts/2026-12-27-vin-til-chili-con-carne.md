@@ -7,6 +7,10 @@ date: 2026-12-27
 category: Hverdagsmat
 permalink: /blogg/vin-til-chili-con-carne/
 dish: "chili con carne med kjøttdeig, bønner, tomat og chili"
+hero:
+  src: /assets/img/chili_con_carne.jpg
+  alt: "en bolle chili con carne med bønner"
+  caption: "Chili con carne – krydret kjøttgryte med bønner"
 ---
 **Kort svar:** moden, saftig frukt, myke tanniner og moderat alkohol er det du bør se etter i vin til chili con carne. Zinfandel og Syrah er gode valg.
 

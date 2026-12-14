@@ -7,6 +7,10 @@ date: 2026-12-26
 category: Hverdagsmat
 permalink: /blogg/vin-til-kyllinggryte/
 dish: "kyllinggryte med fløte, sjampinjong og bacon, servert med ris"
+hero:
+  src: /assets/img/kyllinggryte.jpg
+  alt: "kremet kyllinggryte med sopp i en skål"
+  caption: "Kyllinggryte – varm hverdagsmat i én gryte"
 ---
 **Kort svar:** god syre, middels kropp og litt fylde er det du bør se etter i vin til kyllinggryte. Chardonnay og tørr Riesling er trygge valg.
 

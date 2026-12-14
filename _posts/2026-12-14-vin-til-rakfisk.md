@@ -3,10 +3,14 @@ layout: post
 title: "Vin til rakfisk"
 description: "Rakfisk er salt, syrlig og intens, og serveres med lompe, rødløk og rømme. Velg en frisk, tørr hvitvin med høy syre og tydelig aroma – ikke rødvin."
 lead: "Rakfisk er salt, syrlig og intens, og serveres med lompe, rødløk og rømme. Velg en frisk, tørr hvitvin med høy syre og tydelig aroma – ikke rødvin."
-date: 2026-12-19
+date: 2026-12-14
 category: Sjømat
 permalink: /blogg/vin-til-rakfisk/
 dish: "rakfisk med lompe, rødløk, rømme og kokte poteter"
+hero:
+  src: /assets/img/rakfisk.jpg
+  alt: "rakfisk med lompe, rødløk, rømme og kokte poteter"
+  caption: "Rakfisk – julens mest omdiskuterte tradisjon"
 ---
 **Kort svar:** høy syre, tydelig aroma og ingen eik er det du bør se etter i vin til rakfisk. Grüner Veltliner og Sauvignon Blanc er gode valg.
 

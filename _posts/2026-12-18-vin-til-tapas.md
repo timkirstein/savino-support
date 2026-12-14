@@ -7,6 +7,10 @@ date: 2026-12-18
 category: Forrett
 permalink: /blogg/vin-til-tapas/
 dish: "tapas med chorizo, serranoskinke, manchego, oliven, patatas bravas med aioli og gambas al ajillo"
+hero:
+  src: /assets/img/tapas.jpg
+  alt: "små tapasretter på et bord"
+  caption: "Tapas – mange små smaker på én gang"
 ---
 **Kort svar:** frisk syre, saftig frukt og allsidighet er det du bør se etter i vin til tapas. Albariño, Verdejo, Garnacha og tørr sherry fra Spania dekker det meste.
 

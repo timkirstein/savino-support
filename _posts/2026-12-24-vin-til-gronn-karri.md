@@ -3,10 +3,14 @@ layout: post
 title: "Vin til grønn karri"
 description: "Thai grønn karri med kylling og kokosmelk er sterk, aromatisk og kremet. Velg en aromatisk hvitvin med god syre og litt restsødme, som halvtørr Riesling eller Gewürztraminer."
 lead: "Thai grønn karri med kylling og kokosmelk er sterk, aromatisk og kremet. Velg en aromatisk hvitvin med god syre og litt restsødme, som halvtørr Riesling eller Gewürztraminer."
-date: 2027-01-04
+date: 2026-12-24
 category: Hverdagsmat
 permalink: /blogg/vin-til-gronn-karri/
 dish: "thai grønn karri med kylling, kokosmelk og jasminris"
+hero:
+  src: /assets/img/green_curry.jpg
+  alt: "thai grønn karri i en leirgryte med lime"
+  caption: "Thai grønn karri – kokos, chili og friske urter"
 ---
 **Kort svar:** litt restsødme, høy syre og tydelig aroma er det du bør se etter i vin til grønn karri. Halvtørr Riesling er det tryggeste valget.
 

@@ -3,10 +3,14 @@ layout: post
 title: "Vin til reinsdyrstek"
 description: "Reinsdyrstek med viltsaus og tyttebær er mørt, magert og smaksrikt. Velg en elegant rødvin med frisk syre og rød frukt, som Pinot Noir fra Burgund eller en Syrah."
 lead: "Reinsdyrstek med viltsaus og tyttebær er mørt, magert og smaksrikt. Velg en elegant rødvin med frisk syre og rød frukt, som Pinot Noir fra Burgund eller en Syrah."
-date: 2026-12-24
+date: 2026-12-14
 category: Vilt
 permalink: /blogg/vin-til-reinsdyrstek/
 dish: "reinsdyrstek med viltsaus, tyttebær og poteter"
+hero:
+  src: /assets/img/reinsdyrstek.jpg
+  alt: "reinsdyrstek med mørk saus og stekte poteter"
+  caption: "Reinsdyrstek – festmat fra fjellet til jul"
 ---
 **Kort svar:** frisk syre, elegant rød frukt og myke tanniner er det du bør se etter i vin til reinsdyrstek. Pinot Noir fra Burgund er det klassiske valget.
 

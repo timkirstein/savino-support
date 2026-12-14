@@ -7,6 +7,10 @@ date: 2026-12-20
 category: Kjøtt
 permalink: /blogg/vin-til-lammelar/
 dish: "ovnsstekt lammelår med hvitløk og rosmarin, ovnsbakte poteter og rødvinssaus"
+hero:
+  src: /assets/img/lammelar.jpg
+  alt: "ovnsstekt lammelår på et fat"
+  caption: "Lammelår – søndagsstek til helg og høytid"
 ---
 **Kort svar:** moden mørk frukt, god syre og myke, men tydelige tanniner er det du bør se etter i vin til lammelår. Rioja, Rhône og Syrah er klassiske valg.
 

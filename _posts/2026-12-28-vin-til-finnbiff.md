@@ -7,6 +7,10 @@ date: 2026-12-28
 category: Vilt
 permalink: /blogg/vin-til-finnbiff/
 dish: "finnbiff med reinskav, fløtesaus, tyttebær og potetmos"
+hero:
+  src: /assets/img/finnbiff.jpg
+  alt: "finnbiff i fløtesaus med potetmos og tyttebær"
+  caption: "Finnbiff – reinsdyr, fløtesaus og tyttebær"
 ---
 **Kort svar:** saftig mørk frukt, frisk syre og myke tanniner er det du bør se etter i vin til finnbiff. Syrah og Pinot Noir er trygge valg.
 

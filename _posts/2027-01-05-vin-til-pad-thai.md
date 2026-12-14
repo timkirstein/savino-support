@@ -7,6 +7,10 @@ date: 2027-01-05
 category: Hverdagsmat
 permalink: /blogg/vin-til-pad-thai/
 dish: "pad thai med reker, peanøtter og lime"
+hero:
+  src: /assets/img/pad_thai.jpg
+  alt: "pad thai med reker, peanøtter og lime"
+  caption: "Pad thai – søtt, surt, salt og sterkt i én wok"
 ---
 **Kort svar:** høy syre, aromatisk frukt og gjerne litt restsødme er det du bør se etter i vin til pad thai. Riesling og Gewürztraminer er gode valg.
 

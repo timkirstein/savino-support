@@ -7,6 +7,10 @@ date: 2026-12-16
 category: Sjømat
 permalink: /blogg/vin-til-skrei/
 dish: "skrei med kokte poteter, gulrot og smørsaus"
+hero:
+  src: /assets/img/skrei.jpg
+  alt: "stekt skreifilet med hvit saus og salat"
+  caption: "Skrei – vinterens store fisk fra Lofoten"
 ---
 **Kort svar:** frisk syre, lett til middels kropp og et mineralsk preg er det du bør se etter i vin til skrei. Smørsausen bestemmer hvor mye fylde vinen tåler.
 

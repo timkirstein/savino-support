@@ -7,6 +7,10 @@ date: 2027-01-06
 category: Hverdagsmat
 permalink: /blogg/vin-til-butter-chicken/
 dish: "butter chicken med naan og ris"
+hero:
+  src: /assets/img/butter_chicken.jpg
+  alt: "butter chicken i kremet tomatsaus med naan"
+  caption: "Butter chicken – mild, kremet indisk kylling"
 ---
 **Kort svar:** litt restsødme, god syre og aromatisk frukt er det du bør se etter i vin til butter chicken. Halvtørr Riesling er det tryggeste valget.
 
