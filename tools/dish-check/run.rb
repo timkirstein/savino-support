@@ -16,7 +16,7 @@ dishes   = YAML.load_file(File.join(dir, 'dishes.yml'))
 params = if market == 'se'
   { marketId: 'se', priceMin: 100, priceMax: 400, maxResults: 8, skipIntro: true }
 else
-  { priceMin: 100, priceMax: 500, maxResults: 6 }
+  { priceMin: 100, priceMax: 500, maxResults: 10 }
 end
 
 results = dishes.map do |dish|
@@ -42,7 +42,7 @@ results = dishes.map do |dish|
     { 'dish' => dish, 'http' => res.code, 'success' => body['success'], 'status' => body['status'],
       'questions' => body['questions'], 'introText' => body['introText'],
       'meta' => body['meta']&.slice('homeCountry'), 'sponsored' => body.dig('sponsored', 'wine', 'name'),
-      'recommendations' => recs }
+      'recommendations' => recs, 'raw' => body }
   rescue StandardError => e
     { 'dish' => dish, 'error' => "#{e.class}: #{e.message}" }
   end
