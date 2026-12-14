@@ -16,7 +16,7 @@ dishes   = YAML.load_file(File.join(dir, 'dishes.yml'))
 params = if market == 'se'
   { marketId: 'se', priceMin: 100, priceMax: 400, maxResults: 8, skipIntro: true }
 else
-  { priceMin: 100, priceMax: 500, maxResults: 10 }
+  { marketId: 'no', priceMin: 100, priceMax: 500, maxResults: 8, skipIntro: true }
 end
 
 results = dishes.map do |dish|
