@@ -12,7 +12,7 @@ hero:
   alt: "ostebord med lagrede, harde oster"
   caption: "Lagret ost – jo eldre osten er, desto mer tåler den"
 ---
-**Kort svar:** fylde, frisk syre og nøtteaktig karakter er det du bør se etter i vin til lagret, hard ost. En hvit Chardonnay fra Jura eller Burgund er det tryggeste valget, og til parmesan og lagret pecorino passer også en italiensk rødvin.
+**Kort svar:** fylde, frisk syre og nøtteaktig karakter er det du bør se etter i vin til lagret, hard ost. En fyldig Chardonnay fra Jura eller Burgund er det tryggeste valget, og vil du ha rødt, er en lett Pinot Noir med myke tanniner et godt alternativ.
 
 Når en ost lagres, mister den vann, og smaken blir mer konsentrert. Comté, gruyère, parmesan, lagret gouda og lagret norsk hvitost blir nøtteaktige, salte og fulle av små, sprø krystaller. Det gjør dem lettere å kombinere med vin enn de myke ostene: de har mindre fett som legger seg i munnen, og mer smak som vinen kan spille på.
 
