@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Beste vinapp 2026 – fem vinapper sammenlignet"
+title: "Beste vinapp 2027 – fem vinapper sammenlignet"
 description: "Hvilken vinapp bør du velge i Norge? Vi sammenligner Vinmonopolets app, Vivino, CellarTracker, InVintory og Savino – hva de er gode på, hva de mangler og hva de koster."
 lead: "Det finnes mange vinapper, men de løser ulike problemer. Her sammenligner vi fem av de vanligste i Norge – ut fra hva du faktisk vil gjøre."
 date: 2026-12-16
