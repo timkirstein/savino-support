@@ -33,7 +33,7 @@ Vinmonopolets egen app er gratis og det selvsagte valget for selve kjøpet.
 Vivino er verdens største vinapp, med titalls millioner brukere som vurderer vin.
 
 - **God på:** skann etiketten og se snittkarakter, pris og smaksnotater med en gang. Fin for å huske viner du har drukket og se hva andre mener.
-- **Mangler:** vurderingene kommer fra brukere og blander smak, pris og forventninger. Kjøpsdelen er laget for land der vinhandlere får selge direkte til deg – i Norge kjøper du i stedet på Vinmonopolet. Noen funksjoner, som å skanne flere flasker eller et vinkart, krever Premium.
+- **Mangler:** vurderingene kommer fra brukere og blander smak, pris og forventninger. Vivino selger vin i flere land, blant annet Sverige, men har ingen nettbutikk for Norge – her kjøper du på Vinmonopolet. Noen funksjoner, som å skanne flere flasker eller et vinkart, krever Premium.
 - **Pris:** gratis, med Premium som abonnement.
 
 ## CellarTracker – for den store samlingen
