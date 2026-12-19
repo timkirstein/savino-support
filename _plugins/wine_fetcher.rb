@@ -181,6 +181,7 @@ module Savino
       picks:    picks.map do |r|
         {
           name:     r.dig('wine', 'name'),
+          code:     r.dig('wine', 'code'),
           wineType: wine_type(r),
           score:    r['score'],
           region:   r.dig('wine', 'region'),
