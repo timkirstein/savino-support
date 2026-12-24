@@ -17,7 +17,7 @@ Start med spørsmålet, ikke med appen. De fleste vinapper er gode på én eller
 
 - **Handle:** se pris, lagerstatus og bestille til butikken din.
 - **Vurderinger:** vite hva andre – eller ekspertene – synes om en vin.
-- **Vinkjeller:** holde oversikt over flaskene du har hjemme og når de bør drikkes.
+- **Vinkjeller:** holde oversikt over flaskene du har hjemme og når de bør drikkes. Mangler du et sted å ha dem, kan du lese [guiden til vinskap](/blogg/vinskap-guide/).
 - **Mat:** få vite hvilken vin som passer til det du skal spise.
 
 ## Vinmonopolets app – best for å handle

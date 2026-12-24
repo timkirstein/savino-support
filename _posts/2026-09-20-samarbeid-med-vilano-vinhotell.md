@@ -23,6 +23,8 @@ Vin er levende. Temperatursvingninger, feil luftfuktighet, lys og vibrasjoner ka
 - **Luftfuktighet.** For tørt tørker ut korken; for fuktig kan gi mugg på etiketten.
 - **Ro og mørke.** Vibrasjon og sollys er begge kjente fiender av langtidslagring.
 
+Har du plass til et skap hjemme? Les [hvordan du velger riktig vinskap](/blogg/vinskap-guide/).
+
 ## Hva Vilano tilbyr
 
 Vilano Vinhotell er et eksternt vinlager bygget for nettopp dette – uavhengig av om du har fem eller fem hundre flasker:

@@ -1,20 +1,22 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{% if page.title %}{{ page.title }} · Savino{% else %}Savino Blogg{% endif %}</title>
+  {%- comment -%} seo_title: egen title när den ska skilja sig från H1 {%- endcomment -%}
+  {%- assign head_title = page.seo_title | default: page.title %}
+  <title>{% if page.title %}{{ head_title }} · Savino{% else %}Savino Blogg{% endif %}</title>
   {% if page.description %}<meta name="description" content="{{ page.description }}" />{% endif %}
   <meta name="theme-color" content="#199978" />
   {% assign og_image = page.hero.src | default: '/og-imageV2.png' | absolute_url %}
   <meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}" />
   <meta property="og:site_name" content="Savino" />
-  <meta property="og:title" content="{{ page.title }} · Savino" />
+  <meta property="og:title" content="{{ head_title }} · Savino" />
   {% if page.description %}<meta property="og:description" content="{{ page.description }}" />{% endif %}
   <meta property="og:url" content="{{ page.url | absolute_url }}" />
   <meta property="og:image" content="{{ og_image }}" />
   <meta property="og:locale" content="nb_NO" />
   {% if page.date %}<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}" />{% endif %}
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="{{ page.title }} · Savino" />
+  <meta name="twitter:title" content="{{ head_title }} · Savino" />
   {% if page.description %}<meta name="twitter:description" content="{{ page.description }}" />{% endif %}
   <meta name="twitter:image" content="{{ og_image }}" />
   <link rel="canonical" href="{{ page.url | absolute_url }}" />
@@ -46,6 +48,21 @@
         "name": "Savino",
         "logo": { "@type": "ImageObject", "url": "https://savino.no/logo_primary.png" }
       }
+    }
+  </script>
+  {% endif %}
+  {%- comment -%} breadcrumbs: true i front matter ger BreadcrumbList {%- endcomment -%}
+  {% if page.breadcrumbs %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Savino", "item": "{{ '/' | absolute_url }}" },
+        { "@type": "ListItem", "position": 2, "name": "Blogg", "item": "{{ '/blogg/' | absolute_url }}" },
+        {% if page.category %}{ "@type": "ListItem", "position": 3, "name": {{ page.category | jsonify }}, "item": "{{ '/blogg/kategori/' | absolute_url }}{{ page.category | slugify }}/" },{% endif %}
+        { "@type": "ListItem", "position": {% if page.category %}4{% else %}3{% endif %}, "name": {{ page.title | jsonify }}, "item": "{{ page.url | absolute_url }}" }
+      ]
     }
   </script>
   {% endif %}
