@@ -19,7 +19,7 @@ faq:
   - q: "Hva er forskjellen på et vinskap og et vinkjøleskap?"
     a: "I praksis brukes ordene om det samme i norske butikker. Noen produsenter skiller mellom serveringsskap og lagringsskap. Se derfor på temperaturområdet og antall soner, ikke på navnet."
   - q: "Hvilket vinskap er best i test?"
-    a: "Vi har ikke testet skap selv. Danske Forbrugerrådet Tænk har en uavhengig test fra 2024 med 17 vinkjøleskap, men resultatene krever medlemskap. Ingen av de åtte modellene i tabellen vår står på listen over skapene de testet."
+    a: "Danske Forbrugerrådet Tænk har en uavhengig test fra 2024 med 17 vinkjøleskap, men resultatene krever medlemskap. Ingen av de åtte modellene i tabellen vår står på listen over skapene de testet."
   - q: "Kan et frittstående vinskap bygges inn?"
     a: "Ikke uten videre. Et frittstående skap trenger luft rundt seg og kan bli for varmt i en trang nisje. Bygg det bare inn hvis produsenten skriver at det er laget for det."
   - q: "Hvilken temperatur bør et vinskap ha?"
@@ -116,7 +116,7 @@ Sjekk hvilket område hver sone dekker. I noen skap går begge sonene fra 5 til 
 
 ## Vinskap sammenlignet: åtte modeller {#sammenligning}
 
-Vi har ikke testet skapene. Vi har valgt to modeller i hver gruppe fra norske nettbutikker, med ulik størrelse. Kravet var at skapet var på lager, og at mål, flasketall, lydnivå og soner var oppgitt. Alle tall kommer fra butikken eller produsenten. Rekkefølgen følger type og flasketall, og er ingen rangering.
+Vi har valgt to modeller i hver gruppe fra norske nettbutikker, med ulik størrelse. Kravet var at skapet var på lager, og at mål, flasketall, lydnivå og soner var oppgitt. Alle tall kommer fra butikken eller produsenten. Rekkefølgen følger type og flasketall, og er ingen rangering.
 
 {% include vinskap-tabell.html %}
 
