@@ -6,6 +6,9 @@ lang: nb
 
 permalink: /blogg/:slug/
 
+# Cloudflare Web Analytics-token (Cloudflare > Web analytics > savino.no). Tomt = ingen mätning.
+cloudflare_analytics_token: "e8e2c016f594437c9b2de095d7d61c25"
+
 markdown: kramdown
 kramdown:
   input: GFM
