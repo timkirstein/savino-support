@@ -4,7 +4,7 @@ title: "Vinskap: slik velger du riktig"
 seo_title: "Vinskap: integrert, lite eller frittstående?"
 description: "Integrert, innebygd eller frittstående vinskap? Se forskjellene, hva et lite vinskap rommer, og sammenlign mål, lydnivå og pris på åtte modeller."
 lead: "Plasseringen avgjør hvilken type du kan ha. Deretter handler valget om antall flasker, temperatur og lyd."
-date: 2026-12-24
+date: 2026-12-28
 category: Guide
 permalink: /blogg/vinskap-guide/
 # Tillägg i mallen som bara den här sidan använder
