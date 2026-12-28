@@ -1,0 +1,4 @@
+{% comment %}Cloudflare Web Analytics: räknar besök utan cookies och kräver därför inget samtycke. Token finns i _config.yml, tomt = ingen mätning.{% endcomment %}
+{% if site.cloudflare_analytics_token and site.cloudflare_analytics_token != "" %}
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cloudflare_analytics_token }}"}'></script>
+{% endif %}
