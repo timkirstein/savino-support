@@ -6,6 +6,8 @@ const AW_ID = "AW-18395465832";
 const CONVERSION_LABEL = "AW-18395465832/V2VJCLzNruUcEOiQ0sNE";
 // Gavekort-konverteringer (Savino gavekort klikk).
 const GIFT_CLICK_LABEL = "AW-18395465832/d-BHCPvL_p0dEOiQ0sNE";
+// Google Analytics 4, webbflödet "savino.no" (sidvisningar för hela sajten).
+const GA4_ID = "G-DL1VQBBGHM";
 
 /**
  * Consent Mode v2 state object. Before "Godta", every signal is "denied" —
@@ -27,13 +29,17 @@ function consentState(granted) {
 
 /** Loads gtag.js and configures the Google Ads tag. Runs for every visitor, consenting or not — see consentState() above. */
 function bootstrapGoogleAds() {
-  if (typeof window === "undefined" || window.gtag) return;
+  if (typeof window === "undefined") return;
 
   window.dataLayer = window.dataLayer || [];
-  function gtag(...args) {
-    window.dataLayer.push(args);
+  // Måste skicka `arguments`-objektet: gtag.js ignorerar kommandon som läggs
+  // i dataLayer som en vanlig array, och då skickas ingenting alls.
+  function gtag() {
+    window.dataLayer.push(arguments);
   }
-  window.gtag = gtag;
+  // Firebase (ref-tracking.js) kan ha hunnit skapa window.gtag först. Behåll
+  // den i så fall: båda skriver till samma dataLayer.
+  window.gtag = window.gtag || gtag;
 
   // Must be set before the tag script loads and before any config/event call.
   gtag("consent", "default", consentState(hasAnalyticsConsent()));
@@ -45,6 +51,15 @@ function bootstrapGoogleAds() {
 
   gtag("js", new Date());
   gtag("config", AW_ID);
+}
+
+let ga4Started = false;
+
+/** Startar sidvisningsmätningen i GA4. Körs bara när besökaren har godkänt cookies. */
+function startGa4() {
+  if (ga4Started || !window.gtag) return;
+  ga4Started = true;
+  window.gtag("config", GA4_ID);
 }
 
 /** Delegated click listener for every "Last ned"-button on the site — mirrors meta-pixel.js's download_click. */
@@ -75,9 +90,11 @@ function attachDownloadClickTracking() {
 function init() {
   attachDownloadClickTracking();
   bootstrapGoogleAds();
+  if (hasAnalyticsConsent()) startGa4();
 
   onConsentAccepted(() => {
     window.gtag?.("consent", "update", consentState(true));
+    startGa4();
   });
 }
 
