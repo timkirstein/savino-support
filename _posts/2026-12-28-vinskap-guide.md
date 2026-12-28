@@ -36,6 +36,8 @@ faq:
 - **Har du under 15 flasker og liten plass?** Et lite vinskap holder.
 - **Har du gulvplass og mange flasker?** Et frittstående skap gir som regel mest plass for pengene.
 
+{% include vinskap-snabbliste.html %}
+
 <nav class="guide-innhold" aria-label="Innhold" markdown="1">
 Innhold
 

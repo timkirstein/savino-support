@@ -1,0 +1,28 @@
+{%- comment -%}
+  Kort lista högst upp i guiden, från _data/vinskap.yml. Alla modeller, i samma
+  ordning som tabellen (typ, sedan antal flaskor), aldrig efter provision.
+  Provisionsraden visas bara när minst en produkt har affiliateUrl.
+  Inga tomma rader i HTML-delen: kramdown skulle annars dela upp listan.
+{%- endcomment -%}
+{%- assign sl_typer = "Integrert,Innebygd,Lite,Frittstående" | split: "," -%}
+{%- assign sl_aldst = site.data.vinskap | sort: "prisdatum" | first -%}
+{%- assign sl_man = sl_aldst.prisdatum | date: "%-m" | minus: 1 -%}
+{%- assign sl_annonser = 0 -%}
+<div class="snabbliste">
+<p class="snabbliste-tittel">Åtte vinskap på ett blikk</p>
+<ul>
+{%- for t in sl_typer -%}
+{%- assign sl_rader = site.data.vinskap | where: "typ", t | sort: "flaskor" -%}
+{%- for p in sl_rader -%}
+{%- assign sl_tusen = p.pris | divided_by: 1000 -%}
+{%- assign sl_rest = p.pris | modulo: 1000 | prepend: "00" | slice: -3, 3 -%}
+{%- assign sl_url = p.url -%}{%- assign sl_rel = "noopener" -%}{%- assign sl_annons = false -%}
+{%- if p.affiliateUrl and p.affiliateUrl != "" -%}
+{%- assign sl_url = p.affiliateUrl -%}{%- assign sl_rel = "sponsored nofollow noopener" -%}{%- assign sl_annons = true -%}{%- assign sl_annonser = sl_annonser | plus: 1 -%}
+{%- endif %}
+<li><span class="snabbliste-modell"><strong>{{ p.namn }}</strong><span>{{ p.typ }}, {{ p.plassering }} · {{ p.flaskor }} flasker · {{ p.db }} dB</span></span><span class="snabbliste-kjop"><span class="snabbliste-pris">{{ sl_tusen }}&nbsp;{{ sl_rest }}&nbsp;kr</span>{% if sl_annons %}<span class="reklame-merke">Reklame</span>{% endif %}<a href="{{ sl_url | escape }}" target="_blank" rel="{{ sl_rel }}" aria-label="{{ p.namn | escape }}: se hos {{ p.butik | escape }}" data-track="shop_click" data-product="{{ p.namn | escape }}" data-shop="{{ p.butik | escape }}" data-sponsored="{{ sl_annons }}">Se hos {{ p.butik }}</a></span></li>
+{%- endfor -%}
+{%- endfor %}
+</ul>
+<p class="snabbliste-fot">Priser sist kontrollert {{ sl_aldst.prisdatum | date: "%-d" }}. {{ site.months[sl_man] }} {{ sl_aldst.prisdatum | date: "%Y" }}. Sortert etter type og flasketall, ikke rangert. <a href="#sammenligning">Se mål og soner i hele sammenligningen</a>.{% if sl_annonser > 0 %} <span class="reklame-info">Lenker merket «Reklame» kan gi Savino provisjon hvis du kjøper. Det påvirker verken utvalget eller rekkefølgen.</span>{% endif %}</p>
+</div>
