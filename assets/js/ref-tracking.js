@@ -43,7 +43,7 @@ function getFirebaseHandles() {
       const [
         { initializeApp },
         { initializeAppCheck, ReCaptchaV3Provider },
-        { getAnalytics, logEvent },
+        { initializeAnalytics, logEvent },
         { getFirestore, collection, addDoc, serverTimestamp },
       ] = await Promise.all([
         import("https://www.gstatic.com/firebasejs/12.0.0/firebase-app.js"),
@@ -57,7 +57,9 @@ function getFirebaseHandles() {
         isTokenAutoRefreshEnabled: true,
       });
       return {
-        analytics: getAnalytics(app),
+        // Sidvisningar mäts av GA4-taggen i google-ads.js. Utan detta skulle
+        // samma sidvisning räknas två gånger i samma GA4-egendom.
+        analytics: initializeAnalytics(app, { config: { send_page_view: false } }),
         db: getFirestore(app),
         logEvent,
         collection,
